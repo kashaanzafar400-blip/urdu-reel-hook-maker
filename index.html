@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HookWala — Free Urdu Reel Hook, Caption &amp; Hashtag Maker for TikTok, Instagram &amp; Shorts</title>
+<meta name="description" content="Free Urdu, Roman Urdu and English hook, caption and hashtag maker for TikTok, Instagram Reels and YouTube Shorts creators. Topic likho, ready-to-copy hooks, captions aur hashtags pao.">
+<meta name="keywords" content="urdu caption maker, roman urdu captions, tiktok hook generator, instagram reel caption urdu, hashtag generator urdu, viral hook urdu, youtube shorts caption, hookwala">
+<meta property="og:title" content="HookWala — Urdu Reel Hook &amp; Caption Maker">
+<meta property="og:description" content="Topic likho, 10 strong hooks, 5 captions aur hashtag sets ready-to-copy pao. Roman Urdu, Urdu aur English mein. Free, no login.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"HookWala — Urdu Reel Hook & Caption Maker","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free hook, caption and hashtag maker in Roman Urdu, Urdu script and English for TikTok, Instagram Reels and YouTube Shorts creators."}
+</script>
+<style>
+:root{--bg:#0f0f1a;--card:#1a1a2e;--card2:#22223a;--text:#f2f2f8;--muted:#a7a7c2;--accent:#ffcf3f;--accent2:#ff5c7a;--border:#33334f;--ok:#3ddc84}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Nastaliq Urdu",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{padding:2rem 1rem 1rem;text-align:center}
+.logo{font-size:2.2rem;font-weight:900;letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+.tagline{color:var(--muted);margin-top:.35rem;font-size:1.02rem}
+main{max-width:760px;margin:0 auto;padding:1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.25rem;margin-bottom:1.25rem}
+label{display:block;font-weight:700;margin:.9rem 0 .35rem;font-size:.95rem}
+label:first-child{margin-top:0}
+input[type=text],select{width:100%;padding:.8rem .9rem;border-radius:10px;border:1px solid var(--border);background:var(--card2);color:var(--text);font-size:1rem}
+input[type=text]:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.btn{display:block;width:100%;margin-top:1.2rem;padding:1rem;border:0;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#14141f;font-size:1.1rem;font-weight:900;cursor:pointer}
+.btn:active{transform:scale(.99)}
+.btn.secondary{background:var(--card2);color:var(--text);border:1px solid var(--border)}
+h2{font-size:1.25rem;margin-bottom:.8rem}
+h2 .hint{color:var(--muted);font-size:.85rem;font-weight:400}
+.result{display:flex;gap:.7rem;align-items:flex-start;background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:.85rem .95rem;margin-bottom:.6rem}
+.result p{flex:1;font-size:1.02rem;white-space:pre-wrap;word-break:break-word}
+.result .meta{color:var(--muted);font-size:.8rem;margin-top:.3rem}
+.copy{flex-shrink:0;padding:.5rem .85rem;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--accent);font-weight:800;cursor:pointer;font-size:.9rem}
+.copy.done{color:var(--ok);border-color:var(--ok)}
+[dir=rtl]{font-family:"Noto Nastaliq Urdu",system-ui,sans-serif;line-height:2.1;text-align:right}
+.faq h3{margin:1rem 0 .3rem;font-size:1.02rem}
+.faq p{color:var(--muted)}
+footer{text-align:center;color:var(--muted);padding:1.5rem 1rem 2.5rem;font-size:.92rem}
+footer a{color:var(--accent);text-decoration:none;font-weight:700}
+.disclaimer{font-size:.82rem;color:var(--muted);margin-top:1rem}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Hook<span>Wala</span></div>
+  <p class="tagline">Topic likho, ready hooks, captions aur hashtags copy karo.<br>Roman Urdu, Urdu aur English — TikTok, Instagram Reels aur YouTube Shorts ke liye. Free, no login.</p>
+</header>
+<main>
+  <section class="card" aria-label="Hook generator">
+    <form id="gen-form">
+      <label for="topic">Video ka topic / keyword</label>
+      <input type="text" id="topic" placeholder="e.g. dil tootna, paisa, subah ki aadat, mohabbat" maxlength="60" required>
+      <div class="grid">
+        <div>
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="heartbreak">Heartbreak</option>
+            <option value="love">Love</option>
+            <option value="loneliness">Loneliness</option>
+            <option value="motivation">Motivation</option>
+            <option value="money">Money</option>
+            <option value="news">News</option>
+            <option value="comedy">Comedy</option>
+            <option value="deep">Deep Thoughts</option>
+            <option value="business">Business</option>
+            <option value="fitness">Fitness</option>
+          </select>
+        </div>
+        <div>
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="roman">Roman Urdu</option>
+            <option value="urdu">Urdu (اردو)</option>
+            <option value="english">English</option>
+          </select>
+        </div>
+        <div>
+          <label for="platform">Platform</label>
+          <select id="platform">
+            <option value="tiktok">TikTok</option>
+            <option value="instagram">Instagram Reels</option>
+            <option value="shorts">YouTube Shorts</option>
+          </select>
+        </div>
+        <div>
+          <label for="tone">Tone</label>
+          <select id="tone">
+            <option value="emotional">Emotional</option>
+            <option value="bold">Bold</option>
+            <option value="funny">Funny</option>
+            <option value="serious">Serious</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn" type="submit">Hooks Banao</button>
+    </form>
+  </section>
+
+  <section id="results" class="hidden" aria-live="polite">
+    <div class="card">
+      <h2>Hooks <span class="hint">— pehle 3 second mein bolo ya screen par likho</span></h2>
+      <div id="hooks"></div>
+    </div>
+    <div class="card">
+      <h2>Captions <span class="hint">— copy karke post mein paste karo</span></h2>
+      <div id="captions"></div>
+    </div>
+    <div class="card">
+      <h2>Hashtag Sets <span class="hint">— har set mein zyada se zyada 5, spam nahi</span></h2>
+      <div id="hashtags"></div>
+      <button class="btn secondary" id="regen" type="button">Aur Naye Hooks Do (Shuffle)</button>
+      <p class="disclaimer">Note: Ye tool hooks aur captions likhne mein madad karta hai. Views ya viral hone ki koi guarantee nahi — video ki quality, pehle 3 second aur regular posting hi asal kaam hai. Hashtags apni video se related hi rakho.</p>
+    </div>
+  </section>
+
+  <section class="card faq" aria-label="Frequently asked questions">
+    <h2>Aksar Sawal (FAQ)</h2>
+    <h3>TikTok video ke liye acha hook kaise likhoon?</h3>
+    <p>Hook pehle 3 second mein viewer ko rokta hai. Upar topic likho, category aur tone choose karo — HookWala tumhe 10 ready hooks dega. Jo sab se zyada dil ko lage, wohi video ki pehli line rakho.</p>
+    <h3>Roman Urdu caption kahan milega?</h3>
+    <p>Language mein "Roman Urdu" select karo. Captions Roman Urdu mein milenge, saath character count bhi, taake caption zyada lamba na ho.</p>
+    <h3>Instagram Reel ke liye kitne hashtags lagaoon?</h3>
+    <p>Zyada hashtags spam lagte hain. HookWala har set mein zyada se zyada 5 related aur searchable hashtags deta hai — yehi behtar practice hai.</p>
+    <h3>کیا یہ ٹول اردو رسم الخط میں بھی کام کرتا ہے؟</h3>
+    <p>جی ہاں، Language میں "Urdu (اردو)" منتخب کریں، ہکس اور کیپشن اردو رسم الخط میں ملیں گے۔</p>
+    <h3>Is HookWala free? Login chahiye?</h3>
+    <p>Yes, completely free and no login. Everything runs in your browser; your topic is not sent anywhere.</p>
+    <h3>YouTube Shorts ke liye caption kaise likhein?</h3>
+    <p>Platform mein "YouTube Shorts" choose karo, captions mein subscribe wali line khud shamil ho jayegi aur hashtags Shorts ke hisaab se honge.</p>
+  </section>
+</main>
+<footer>
+  Made by <a href="https://www.instagram.com/mkayzee__/" rel="noopener">Mkayzee</a> — creators ke liye, creators ki taraf se.
+</footer>
+
+<script>
+// === LOGIC START ===
+const HookWala = (() => {
+  const CATEGORIES = {
+    heartbreak:{roman:"dil tootna",urdu:"دل ٹوٹنا",english:"heartbreak",tags:["#heartbreak","#sadstatus","#brokenheart","#dard","#urduquotes"],search:["#heartbreakquotes","#sadreels","#emotionalstatus"]},
+    love:{roman:"mohabbat",urdu:"محبت",english:"love",tags:["#love","#mohabbat","#lovestatus","#romantic","#urduquotes"],search:["#lovequotes","#romanticstatus","#mohabbatquotes"]},
+    loneliness:{roman:"tanhai",urdu:"تنہائی",english:"loneliness",tags:["#lonely","#tanhai","#alone","#sadstatus","#deepthoughts"],search:["#lonelinessquotes","#alonequotes","#tanhaiquotes"]},
+    motivation:{roman:"hosla",urdu:"حوصلہ",english:"motivation",tags:["#motivation","#success","#nevergiveup","#mindset","#urduquotes"],search:["#motivationalquotes","#successmindset","#dailymotivation"]},
+    money:{roman:"paisa",urdu:"پیسہ",english:"money",tags:["#money","#finance","#savingmoney","#personalfinance","#moneytips"],search:["#moneysavingtips","#financetips","#budgeting"]},
+    news:{roman:"khabar",urdu:"خبر",english:"news",tags:["#news","#breakingnews","#pakistan","#latestnews","#updates"],search:["#pakistannews","#newsupdate","#headlines"]},
+    comedy:{roman:"hansi",urdu:"ہنسی",english:"comedy",tags:["#comedy","#funny","#funnyvideos","#hansi","#memes"],search:["#funnyreels","#comedyshorts","#funnyurdu"]},
+    deep:{roman:"gehri soch",urdu:"گہری سوچ",english:"deep thoughts",tags:["#deepthoughts","#quotes","#urduquotes","#lifequotes","#soch"],search:["#deepquotes","#lifequotesdaily","#urduadab"]},
+    business:{roman:"karobar",urdu:"کاروبار",english:"business",tags:["#business","#entrepreneur","#smallbusiness","#businesstips","#startup"],search:["#businesstipsurdu","#entrepreneurmindset","#onlinebusiness"]},
+    fitness:{roman:"sehat",urdu:"صحت",english:"fitness",tags:["#fitness","#workout","#health","#gym","#fitlife"],search:["#fitnessmotivation","#homeworkout","#healthtips"]}
+  };
+  const PLATFORM_TAGS = {
+    tiktok:["#tiktok","#fyp","#foryou"],
+    instagram:["#reels","#instagramreels","#reelsinstagram"],
+    shorts:["#shorts","#youtubeshorts","#shortsvideo"]
+  };
+  const CTA = {
+    roman:{tiktok:"Roz aisi videos ke liye follow kar lo.",instagram:"Roz aisi reels ke liye follow kar lo.",shorts:"Roz aisi Shorts ke liye subscribe kar lo."},
+    urdu:{tiktok:"روز ایسی ویڈیوز کے لیے فالو کر لو۔",instagram:"روز ایسی ریلز کے لیے فالو کر لو۔",shorts:"روز ایسی شارٹس کے لیے سبسکرائب کر لو۔"},
+    english:{tiktok:"Follow for daily videos like this.",instagram:"Follow for daily reels like this.",shorts:"Subscribe for daily Shorts like this."}
+  };
+  const HOOKS = {
+    roman:{
+      emotional:["{t}... ye lafz sunte hi dil ruk sa jata hai","Koi {t} ko samjhe to sahi, dard khud bol uthta hai","Raat ke 3 baje {t} yaad aaye to neend kahan aati hai","{t} ne sikha diya, har muskurahat ke peeche ek kahani hoti hai","Log kehte hain bhool jao, par {t} bhoolta kahan hai","Agar tum bhi {t} se guzre ho, ye video sirf tumhare liye hai","{t} ka dard wohi samjhega jo chup chaap seh chuka ho","Ek din {t} bhi sirf ek yaad ban jayega, bas aaj ka din mushkil hai","Dil ne kaha ruk jao, {t} ne kaha chalte raho","{t} mein jo khoya, us se zyada khud ko paaya","Kuch zakham {t} jaise hote hain, dikhte nahi, dukhte hain","Tum akelay nahi ho, {t} har dil ko kabhi na kabhi chhoota hai"],
+      bold:["Ruko! {t} ke baare mein ye sach koi nahi batata","{t} mein 90% log yehi ghalti karte hain","Agar {t} samajhna hai to pehle ye sun lo","Ye {t} wali baat tumhe hila kar rakh degi","{t}: jo dikhta hai, woh hota nahi","3 second mein {t} ka asal raaz samjho","Koi nahi bolega, main bolta hoon: {t} aise kaam karta hai","{t} par sab chup hain, aaj baat hogi","Galat samjhe the tum {t} ko, asal baat ye hai","Ye ek line {t} ke baare mein tumhari soch badal degi","{t} ka woh pehlu jo sab chhupa rahe hain","Save kar lo, {t} par ye baat dobara nahi milegi"],
+      funny:["{t} aur main, dono ek dusre se pareshan hain","Jab {t} aata hai, dimagh chhutti par chala jata hai","{t} ka scene kuch aisa hai ke hansi bhi aati hai, rona bhi","Mummy ne kaha tha {t} se door raho, hum ne suna hi nahi","{t} mein expert hoon, bas result ulta aata hai","Ye {t} hai ya comedy show, samajh nahi aata","{t} ke chakkar mein jo hua, wohi asal mazah hai","Log {t} ko serious lete hain, main popcorn le kar baitha hoon","{t} ne aaj phir wohi harkat kar di","Agar {t} ek insaan hota, to sab se zyada block hota","{t} samajhne gaya tha, khud confuse ho kar aa gaya","Ye wala {t} moment sab ke saath hota hai, maan lo"],
+      serious:["{t} par baat karna zaroori hai, aur aaj wohi baat hogi","Haqeeqat ye hai ke {t} hum sab ko mutasir karta hai","{t} ko samajhne ke liye pehle sach sunna hoga","Ye video {t} ke un pehluon par hai jin par kam baat hoti hai","{t} sirf ek lafz nahi, ek poori kahani hai","Agar {t} tumhari zindagi ka hissa hai, ye sunna zaroori hai","{t} ke baare mein woh baatein jo har kisi ko pata honi chahiyein","Waqt aa gaya hai {t} ko sanjeedgi se lene ka","{t} mein chhupa sabak har kisi ke kaam ka hai","Sawal ye nahi ke {t} kya hai, sawal ye hai ke hum kya karte hain","{t} par khamoshi ab khatam honi chahiye","Ye teen baatein {t} ke baare mein hamesha yaad rakho"]
+    },
+    urdu:{
+      emotional:["{t} کا نام آتے ہی دل ٹھہر سا جاتا ہے","کوئی {t} کو سمجھے تو سہی، درد خود بول اٹھتا ہے","رات کے تین بجے {t} یاد آئے تو نیند کہاں آتی ہے","{t} نے سکھا دیا، ہر مسکراہٹ کے پیچھے ایک کہانی ہوتی ہے","لوگ کہتے ہیں بھول جاؤ، مگر {t} بھولتا کہاں ہے","اگر تم بھی {t} سے گزرے ہو تو یہ ویڈیو صرف تمہارے لیے ہے","{t} کا درد وہی سمجھے گا جو چپ چاپ سہہ چکا ہو","ایک دن {t} بھی صرف ایک یاد بن جائے گا، بس آج کا دن مشکل ہے","دل نے کہا رک جاؤ، {t} نے کہا چلتے رہو","{t} میں جو کھویا، اس سے زیادہ خود کو پایا","کچھ زخم {t} جیسے ہوتے ہیں، دکھائی نہیں دیتے، مگر دکھتے بہت ہیں","تم اکیلے نہیں ہو، {t} ہر دل کو کبھی نہ کبھی چھوتا ہے"],
+      bold:["رکو! {t} کے بارے میں یہ سچ کوئی نہیں بتاتا","{t} میں نوے فیصد لوگ یہی غلطی کرتے ہیں","اگر {t} سمجھنا ہے تو پہلے یہ سن لو","یہ {t} والی بات تمہیں ہلا کر رکھ دے گی","{t}: جو دکھتا ہے، وہ ہوتا نہیں","تین سیکنڈ میں {t} کا اصل راز سمجھو","کوئی نہیں بولے گا، میں بولتا ہوں: {t} ایسے کام کرتا ہے","{t} پر سب چپ ہیں، آج بات ہوگی","غلط سمجھے تھے تم {t} کو، اصل بات یہ ہے","یہ ایک جملہ {t} کے بارے میں تمہاری سوچ بدل دے گا","{t} کا وہ پہلو جو سب چھپا رہے ہیں","محفوظ کر لو، {t} پر یہ بات دوبارہ نہیں ملے گی"],
+      funny:["{t} اور میں، دونوں ایک دوسرے سے پریشان ہیں","جب {t} آتا ہے تو دماغ چھٹی پر چلا جاتا ہے","{t} کا حال کچھ ایسا ہے کہ ہنسی بھی آتی ہے اور رونا بھی","امی نے کہا تھا {t} سے دور رہو، ہم نے سنا ہی نہیں","{t} میں ماہر ہوں، بس نتیجہ الٹا آتا ہے","یہ {t} ہے یا مزاحیہ پروگرام، سمجھ نہیں آتا","{t} کے چکر میں جو ہوا، وہی اصل مزہ ہے","لوگ {t} کو سنجیدہ لیتے ہیں، میں پاپ کارن لے کر بیٹھا ہوں","{t} نے آج پھر وہی حرکت کر دی","اگر {t} انسان ہوتا تو سب سے زیادہ بلاک ہوتا","{t} سمجھنے گیا تھا، خود الجھ کر آ گیا","یہ والا {t} لمحہ سب کے ساتھ ہوتا ہے، مان لو"],
+      serious:["{t} پر بات کرنا ضروری ہے، اور آج وہی بات ہوگی","حقیقت یہ ہے کہ {t} ہم سب کو متاثر کرتا ہے","{t} کو سمجھنے کے لیے پہلے سچ سننا ہوگا","یہ ویڈیو {t} کے ان پہلوؤں پر ہے جن پر کم بات ہوتی ہے","{t} صرف ایک لفظ نہیں، ایک پوری کہانی ہے","اگر {t} تمہاری زندگی کا حصہ ہے تو یہ سننا ضروری ہے","{t} کے بارے میں وہ باتیں جو ہر کسی کو معلوم ہونی چاہئیں","وقت آ گیا ہے {t} کو سنجیدگی سے لینے کا","{t} میں چھپا سبق ہر کسی کے کام کا ہے","سوال یہ نہیں کہ {t} کیا ہے، سوال یہ ہے کہ ہم کیا کرتے ہیں","{t} پر خاموشی اب ختم ہونی چاہیے","یہ تین باتیں {t} کے بارے میں ہمیشہ یاد رکھو"]
+    },
+    english:{
+      emotional:["{t}... one word, and the heart just stops","If only someone understood {t}, the pain would speak itself","It's 3 a.m. and {t} won't let you sleep","{t} taught me every smile hides a story","People say move on, but {t} never really leaves","If you've been through {t}, this video is only for you","Only someone who silently survived {t} will understand this","One day {t} will just be a memory. Today is the hard part","My heart said stop. {t} said keep going","What I lost in {t}, I found in myself","Some wounds are like {t}: invisible, but they ache","You are not alone. {t} touches every heart once"],
+      bold:["Stop! Nobody tells you this truth about {t}","90% of people make this one mistake with {t}","If you want to understand {t}, hear this first","This one thing about {t} will shake you","{t}: what you see is not what it is","The real secret of {t}, in 3 seconds","Nobody will say it, so I will: this is how {t} works","Everyone is silent about {t}. Today we talk","You understood {t} wrong. Here is the truth","One line about {t} that changes how you think","The side of {t} everyone is hiding","Save this. You won't hear this about {t} again"],
+      funny:["{t} and I are both tired of each other","When {t} shows up, my brain goes on leave","{t} is funny and painful at the same time","Mom warned me about {t}. I did not listen","I'm an expert at {t}. The results are just backwards","Is this {t} or a comedy show?","What happened because of {t} is the real joke","People take {t} seriously. I brought popcorn","{t} did it again today","If {t} were a person, it would be blocked the most","I went to understand {t} and came back confused","This {t} moment happens to everyone. Admit it"],
+      serious:["We need to talk about {t}, and today we will","The truth is, {t} affects all of us","To understand {t}, first hear the truth","This video is about the side of {t} nobody discusses","{t} is not just a word, it is a whole story","If {t} is part of your life, you need to hear this","Things about {t} everyone should know","It is time to take {t} seriously","The lesson hidden in {t} is for everyone","The question is not what {t} is. It is what we do","The silence around {t} should end now","Three things about {t} to always remember"]
+    }
+  };
+  const CAPTIONS = {
+    roman:["{t} par ye baat dil ko lagi ho to save kar lo. Tumhara tajurba kya hai?","{c} ki ye kahani sirf meri nahi, hum sab ki hai. Share karo us dost ko jise is ki zaroorat hai.","{t} samajhna asaan nahi, par ye video sab kuch keh gayi. Comment mein apni raaye do.","Aaj ka sabak: {t} ko halka mat lo. Agree ho to dil wala button dabao.","{t} ke baare mein woh baat jo sab sochte hain, bolta koi nahi. Tum kya kehte ho?","Ye {c} wali feeling sab ko hoti hai, bas lafz nahi milte. Save kar lo, kaam aayega.","{t} — ek lafz, hazaar kahaniyan. Apni kahani comment mein likho.","Agar ye video dil ko chhoo gayi to share zaroor karna. {t} par aur videos aa rahi hain."],
+    urdu:["{t} پر یہ بات دل کو لگی ہو تو محفوظ کر لو۔ تمہارا تجربہ کیا ہے؟","{c} کی یہ کہانی صرف میری نہیں، ہم سب کی ہے۔ اس دوست کو بھیجو جسے اس کی ضرورت ہے۔","{t} سمجھنا آسان نہیں، مگر یہ ویڈیو سب کچھ کہہ گئی۔ تبصرے میں اپنی رائے دو۔","آج کا سبق: {t} کو ہلکا مت لو۔ متفق ہو تو دل والا بٹن دباؤ۔","{t} کے بارے میں وہ بات جو سب سوچتے ہیں، بولتا کوئی نہیں۔ تم کیا کہتے ہو؟","یہ {c} والی کیفیت سب کو ہوتی ہے، بس لفظ نہیں ملتے۔ محفوظ کر لو، کام آئے گا۔","{t} — ایک لفظ، ہزار کہانیاں۔ اپنی کہانی تبصرے میں لکھو۔","اگر یہ ویڈیو دل کو چھو گئی تو آگے ضرور بھیجنا۔ {t} پر مزید ویڈیوز آ رہی ہیں۔"],
+    english:["If this about {t} hit your heart, save it. What is your experience?","This {c} story is not just mine, it is ours. Share it with a friend who needs it.","Understanding {t} is not easy, but this video said it all. Tell me your view in the comments.","Today's lesson: never take {t} lightly. Tap the heart if you agree.","The thing about {t} everyone thinks but nobody says. What do you think?","Everyone feels this {c} feeling, words just fail. Save this for later.","{t} — one word, a thousand stories. Write yours in the comments.","If this touched your heart, please share. More videos on {t} are coming."]
+  };
+  function rng(seed){let a=seed>>>0||1;return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+  function shuffled(arr,rand){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+  function fill(tpl,topic,catLabel){return tpl.split("{t}").join(topic).split("{c}").join(catLabel)}
+  function topicTag(topic){
+    const slug=topic.toLowerCase().replace(/[^a-z0-9 ]/g,"").trim().replace(/\s+/g,"");
+    return slug.length>=3?"#"+slug:null;
+  }
+  function dedupeCap(tags){const seen=new Set(),out=[];for(const t of tags){if(!t)continue;const k=t.toLowerCase();if(!seen.has(k)){seen.add(k);out.push(t)}if(out.length>=5)break}return out}
+  function generate(opts){
+    const topic=(opts.topic||"").trim()||"ye baat";
+    const cat=CATEGORIES[opts.category]||CATEGORIES.deep;
+    const lang=HOOKS[opts.language]?opts.language:"roman";
+    const tone=HOOKS[lang][opts.tone]?opts.tone:"emotional";
+    const platform=PLATFORM_TAGS[opts.platform]?opts.platform:"tiktok";
+    const rand=rng(opts.seed||1);
+    const catLabel=cat[lang];
+    const hooks=shuffled(HOOKS[lang][tone],rand).slice(0,10).map(t=>fill(t,topic,catLabel));
+    const cta=CTA[lang][platform];
+    const captions=shuffled(CAPTIONS[lang],rand).slice(0,5).map(t=>fill(t,topic,catLabel)+" "+cta);
+    const tt=topicTag(topic);
+    const hashtagSets=[
+      {name:"Reach set",tags:dedupeCap([PLATFORM_TAGS[platform][0],PLATFORM_TAGS[platform][1],cat.tags[0],tt,cat.tags[3]])},
+      {name:"Niche set",tags:dedupeCap([cat.tags[0],cat.tags[1],cat.tags[2],tt,cat.tags[4]])},
+      {name:"Search set",tags:dedupeCap([cat.search[0],cat.search[1],tt,cat.search[2],PLATFORM_TAGS[platform][2]])}
+    ];
+    return {hooks,captions,hashtagSets};
+  }
+  return {generate,CATEGORIES};
+})();
+if (typeof module!=="undefined"&&module.exports){module.exports=HookWala}
+// === LOGIC END ===
+
+(function(){
+  let seed=Date.now()%100000;
+  let lastOpts=null;
+  const $=id=>document.getElementById(id);
+  function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+  function row(text,meta,rtl){
+    return '<div class="result"><div style="flex:1"><p'+(rtl?' dir="rtl"':"")+'>'+esc(text)+'</p>'+(meta?'<div class="meta">'+esc(meta)+'</div>':"")+'</div><button type="button" class="copy" data-copy="'+esc(text)+'">Copy</button></div>';
+  }
+  function render(opts){
+    const out=HookWala.generate(Object.assign({},opts,{seed:seed}));
+    const rtl=opts.language==="urdu";
+    $("hooks").innerHTML=out.hooks.map(h=>row(h,"",rtl)).join("");
+    $("captions").innerHTML=out.captions.map(c=>row(c,c.length+" characters",rtl)).join("");
+    $("hashtags").innerHTML=out.hashtagSets.map(s=>row(s.tags.join(" "),s.name+" · "+s.tags.length+" hashtags",false)).join("");
+    $("results").classList.remove("hidden");
+    document.querySelectorAll(".copy").forEach(btn=>{
+      btn.addEventListener("click",async()=>{
+        const text=btn.getAttribute("data-copy");
+        try{await navigator.clipboard.writeText(text)}
+        catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}
+        btn.textContent="Copied";btn.classList.add("done");
+        setTimeout(()=>{btn.textContent="Copy";btn.classList.remove("done")},1600);
+      });
+    });
+  }
+  $("gen-form").addEventListener("submit",e=>{
+    e.preventDefault();
+    lastOpts={topic:$("topic").value,category:$("category").value,language:$("language").value,platform:$("platform").value,tone:$("tone").value};
+    seed=(seed+7919)%100000000;
+    render(lastOpts);
+    $("results").scrollIntoView({behavior:"smooth"});
+  });
+  $("regen").addEventListener("click",()=>{
+    if(!lastOpts)return;
+    seed=(seed+104729)%100000000;
+    render(lastOpts);
+  });
+})();
+</script>
+</body>
+</html>
