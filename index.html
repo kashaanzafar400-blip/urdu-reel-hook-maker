@@ -7,7 +7,7 @@
 <meta name="description" content="Free Urdu, Roman Urdu and English hook, caption and hashtag maker for TikTok, Instagram Reels and YouTube Shorts creators. Topic likho, ready-to-copy hooks, captions aur hashtags pao.">
 <meta name="keywords" content="urdu caption maker, roman urdu captions, tiktok hook generator, instagram reel caption urdu, hashtag generator urdu, viral hook urdu, youtube shorts caption, hookbanao">
 <meta property="og:title" content="HookBanao — Urdu Reel Hook &amp; Caption Maker">
-<meta property="og:description" content="Topic likho, 10 strong hooks, 5 captions aur hashtag sets ready-to-copy pao. Roman Urdu, Urdu aur English mein. Free, no login.">
+<meta property="og:description" content="Topic likho, 10 strong hooks, 5 captions aur hashtag sets ready-to-copy pao. Roman Urdu, Urdu aur English mein. Free shuru karo, login se limit khul jati hai.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hookbanao.com/">
 <link rel="canonical" href="https://hookbanao.com/">
@@ -18,38 +18,221 @@
 {"@context":"https://schema.org","@type":"WebApplication","name":"HookBanao — Urdu Reel Hook & Caption Maker","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free hook, caption and hashtag maker in Roman Urdu, Urdu script and English for TikTok, Instagram Reels and YouTube Shorts creators."}
 </script>
 <style>
-:root{--bg:#0f0f1a;--card:#1a1a2e;--card2:#22223a;--text:#f2f2f8;--muted:#a7a7c2;--accent:#ffcf3f;--accent2:#ff5c7a;--border:#33334f;--ok:#3ddc84}
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap');
+:root{--bg:#fff3e4;--ink:#241036;--muted:#4c3866;--soft:#6b5583;--pink:#ff2e88;--violet:#7c3aed;--amber:#ff7a18;--cyan:#0284c7;--glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.85);--line:rgba(124,58,237,.2);--ok:#059669;--grad:linear-gradient(92deg,#ff7a18,#ff2e88 48%,#7c3aed)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Nastaliq Urdu",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-header{padding:2rem 1rem 1rem;text-align:center}
-.logo{font-size:2.2rem;font-weight:900;letter-spacing:-.5px}
-.logo span{color:var(--accent)}
-.tagline{color:var(--muted);margin-top:.35rem;font-size:1.02rem}
-main{max-width:760px;margin:0 auto;padding:1rem}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.25rem;margin-bottom:1.25rem}
-label{display:block;font-weight:700;margin:.9rem 0 .35rem;font-size:.95rem}
-label:first-child{margin-top:0}
-input[type=text],select{width:100%;padding:.8rem .9rem;border-radius:10px;border:1px solid var(--border);background:var(--card2);color:var(--text);font-size:1rem}
-input[type=text]:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Nastaliq Urdu",sans-serif;color:var(--ink);line-height:1.6;min-height:100vh;background:linear-gradient(180deg,#fff3e4,#ffe4f1 38%,#e9e4ff 78%,#dff6ff)}
+::selection{background:#ff4d8d;color:#fff}
+header{max-width:880px;margin:0 auto;padding:1.1rem 1rem 0;text-align:center}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.55rem .7rem .55rem 1rem;background:var(--glass);border:1px solid var(--line);border-radius:999px;backdrop-filter:blur(14px);box-shadow:0 18px 45px rgba(190,24,93,.18)}
+.logo{font-size:1.45rem;font-weight:900;letter-spacing:-.6px;line-height:1}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo a{color:var(--ink);text-decoration:none}
+.free-pill{flex-shrink:0;font-size:.78rem;font-weight:800;color:#24102e;background:linear-gradient(92deg,#ffd166,#ffb020);padding:.42rem .8rem;border-radius:999px;box-shadow:0 8px 22px rgba(255,176,32,.35)}
+.hero{padding:2.6rem .4rem 1.4rem}
+.badge{display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:800;color:#9d174d;background:rgba(255,255,255,.72);border:1px solid rgba(255,77,141,.45);padding:.42rem .9rem;border-radius:999px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#ff4d8d;box-shadow:0 0 0 0 rgba(255,77,141,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,77,141,0)}100%{box-shadow:0 0 0 0 rgba(255,77,141,0)}}
+.hero h1{font-size:clamp(2.35rem,8.5vw,4.1rem);line-height:1.06;font-weight:900;letter-spacing:-1.6px;margin:1rem 0 .8rem}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{color:var(--muted);font-size:clamp(1rem,3.6vw,1.14rem);max-width:620px;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin:1.35rem auto .2rem;max-width:680px}
+.chip{font:inherit;font-size:.88rem;font-weight:700;color:var(--ink);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;cursor:pointer;backdrop-filter:blur(10px);transition:transform .18s,background .18s,border-color .18s;min-height:44px}
+.chip:hover,.chip:focus-visible{transform:translateY(-2px) rotate(-.5deg);background:var(--glass2);border-color:rgba(255,176,32,.65);outline:none}
+main{max-width:880px;margin:0 auto;padding:1rem 1rem 0}
+.card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.045));border:1px solid var(--line);border-radius:28px;padding:1.5rem;margin-bottom:1.3rem;backdrop-filter:blur(16px);box-shadow:0 24px 60px rgba(190,24,93,.16)}
+.tool-card{padding:1.7rem 1.5rem 1.5rem;overflow:hidden}
+.tool-card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--grad)}
+.tool-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.4rem}
+.tool-head .spark{flex-shrink:0;width:46px;height:46px;display:grid;place-items:center;font-size:1.35rem;border-radius:15px;background:var(--grad);box-shadow:0 12px 28px rgba(255,77,141,.45)}
+.tool-head h2{margin:0;font-size:1.35rem;letter-spacing:-.4px}
+.tool-head p{color:var(--soft);font-size:.92rem}
+label{display:block;font-weight:800;margin:1.05rem 0 .4rem;font-size:.94rem}
+input[type=text],select{width:100%;min-height:54px;padding:.85rem 1rem;border-radius:16px;border:1.5px solid var(--line);background:rgba(255,255,255,.88);color:var(--ink);font:inherit;font-size:1rem;transition:border-color .18s,box-shadow .18s}
+input[type=text]::placeholder{color:#8a739e}
+input[type=text]:focus,select:focus{outline:none;border-color:#ff4d8d;box-shadow:0 0 0 4px rgba(255,77,141,.22)}
+select option{color:#1b0a33}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
-.btn{display:block;width:100%;margin-top:1.2rem;padding:1rem;border:0;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#14141f;font-size:1.1rem;font-weight:900;cursor:pointer}
-.btn:active{transform:scale(.99)}
-.btn.secondary{background:var(--card2);color:var(--text);border:1px solid var(--border)}
-h2{font-size:1.25rem;margin-bottom:.8rem}
-h2 .hint{color:var(--muted);font-size:.85rem;font-weight:400}
-.result{display:flex;gap:.7rem;align-items:flex-start;background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:.85rem .95rem;margin-bottom:.6rem}
-.result p{flex:1;font-size:1.02rem;white-space:pre-wrap;word-break:break-word}
-.result .meta{color:var(--muted);font-size:.8rem;margin-top:.3rem}
-.copy{flex-shrink:0;padding:.5rem .85rem;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--accent);font-weight:800;cursor:pointer;font-size:.9rem}
-.copy.done{color:var(--ok);border-color:var(--ok)}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.card{padding:1.25rem 1.1rem;border-radius:24px}.tool-card{padding:1.45rem 1.1rem 1.25rem}}
+.btn{display:block;width:100%;min-height:60px;margin-top:1.35rem;padding:1rem;border:0;border-radius:18px;background:var(--grad);color:#fff;font:inherit;font-size:1.16rem;font-weight:900;letter-spacing:-.2px;cursor:pointer;box-shadow:0 18px 38px rgba(255,77,141,.42);transition:transform .16s,box-shadow .16s,filter .16s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 24px 46px rgba(255,77,141,.5)}
+.btn:active{transform:scale(.985)}
+.btn.secondary{background:var(--glass2);color:var(--ink);border:1px solid var(--line);box-shadow:none;font-size:1rem;min-height:54px}
+.mini-note{text-align:center;color:var(--soft);font-size:.86rem;margin-top:.8rem}
+h1{font-size:clamp(1.7rem,6vw,2.3rem);line-height:1.18;letter-spacing:-.8px;margin-bottom:.5rem}
+h2{font-size:1.32rem;letter-spacing:-.4px;margin-bottom:.85rem}
+h2 .hint{color:var(--soft);font-size:.86rem;font-weight:600}
+.section-title{text-align:center;font-size:clamp(1.5rem,5.5vw,2rem);margin:.6rem 0 1.1rem}
+.section-title .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps,.features,.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-bottom:1.3rem}
+@media(max-width:680px){.steps,.features,.guides{grid-template-columns:1fr}}
+.tile{background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.04));border:1px solid var(--line);border-radius:24px;padding:1.25rem;backdrop-filter:blur(14px);transition:transform .2s,border-color .2s}
+.tile:hover{transform:translateY(-4px);border-color:rgba(255,176,32,.55)}
+.tile .icon{width:50px;height:50px;display:grid;place-items:center;font-size:1.45rem;border-radius:16px;margin-bottom:.75rem;background:rgba(255,176,32,.18)}
+.tile:nth-child(2) .icon{background:rgba(255,77,141,.2)}
+.tile:nth-child(3) .icon{background:rgba(34,211,238,.18)}
+.tile h3{font-size:1.06rem;margin-bottom:.3rem}
+.tile p{color:var(--muted);font-size:.94rem}
+.tile a{color:#ffd166;font-weight:800;text-decoration:none}
+.tile a:hover{text-decoration:underline}
+.result{display:flex;gap:.75rem;align-items:flex-start;background:rgba(255,255,255,.8);border:1px solid var(--line);border-left:5px solid #ff4d8d;border-radius:18px;padding:.95rem 1rem;margin-bottom:.65rem;animation:pop .35s ease both}
+.result:nth-child(even){border-left-color:#ffb020}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.result p{flex:1;font-size:1.03rem;white-space:pre-wrap;word-break:break-word}
+.result .meta{color:var(--soft);font-size:.8rem;margin-top:.3rem}
+.copy{flex-shrink:0;min-height:44px;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(255,209,102,.55);background:rgba(255,176,32,.14);color:#ffd166;font:inherit;font-weight:800;cursor:pointer;font-size:.9rem;transition:transform .15s,background .15s}
+.copy:hover{transform:translateY(-1px);background:rgba(255,176,32,.24)}
+.copy.done{color:#052e1d;background:var(--ok);border-color:var(--ok)}
 [dir=rtl]{font-family:"Noto Nastaliq Urdu",system-ui,sans-serif;line-height:2.1;text-align:right}
-.faq h3{margin:1rem 0 .3rem;font-size:1.02rem}
-.faq p{color:var(--muted)}
-footer{text-align:center;color:var(--muted);padding:1.5rem 1rem 2.5rem;font-size:.92rem}
-footer a{color:var(--accent);text-decoration:none;font-weight:700}
-.disclaimer{font-size:.82rem;color:var(--muted);margin-top:1rem}
+.faq h3{margin:1.15rem 0 .3rem;font-size:1.04rem}
+.faq p,.card p,.card li{color:var(--muted)}
+.card ul,.card ol{margin:.35rem 0 .35rem 1.25rem}
+.card li{margin:.45rem 0}
+.card h2{margin-top:1.5rem}
+.card h2:first-of-type{margin-top:.6rem}
+.updated{display:inline-block;font-size:.84rem;font-weight:700;color:#ffd166;background:rgba(255,176,32,.13);border:1px solid rgba(255,176,32,.35);padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem}
+a{color:#ffd166}
+footer{max-width:880px;margin:0 auto;text-align:center;color:var(--soft);padding:1.6rem 1rem 2.8rem;font-size:.93rem}
+footer .foot-logo{font-size:1.5rem;font-weight:900;color:var(--ink);letter-spacing:-.5px}
+footer .foot-logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+footer a{color:#ffd166;text-decoration:none;font-weight:700}
+footer a:hover{text-decoration:underline}
+footer nav{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1rem}
+footer nav a{font-weight:700;font-size:.86rem;color:var(--muted);background:var(--glass);border:1px solid var(--line);padding:.5rem .9rem;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+footer nav a:hover{color:#fff;border-color:rgba(255,77,141,.6);text-decoration:none}
+.disclaimer{font-size:.84rem;color:var(--soft);margin-top:1rem}
 .hidden{display:none}
+
+.chip-scroll{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:.3rem .1rem .7rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chip-scroll::-webkit-scrollbar{display:none}
+.chip-scroll .chip{flex-shrink:0}
+.cat-chip.active{border-color:#ffb020!important;background:rgba(255,176,32,.24)!important;color:#fff}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:20px;padding:.45rem;margin-bottom:1rem}
+.tab{font:inherit;font-weight:800;font-size:.92rem;color:var(--muted);background:transparent;border:0;border-radius:15px;padding:.8rem .2rem;cursor:pointer;min-height:52px;transition:background .18s,color .18s}
+.tab.active{background:var(--grad);color:#fff;box-shadow:0 12px 28px rgba(255,77,141,.4)}
+.tab-panel{display:none}
+.tab-panel.active{display:block;animation:pop .3s ease both}
+.panel-label{font-weight:900;font-size:1.02rem;margin:.2rem 0 .1rem}
+.panel-label .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.panel-hint{color:var(--soft);font-size:.88rem;margin-bottom:.5rem}
+
+.quota-pill{flex-shrink:0;font-size:.78rem;font-weight:800;color:#ffe3ef;background:rgba(255,77,141,.18);border:1px solid rgba(255,77,141,.5);padding:.42rem .8rem;border-radius:999px;white-space:nowrap}
+.quota-pill.low{color:#24102e;background:linear-gradient(92deg,#ffd166,#ffb020);border-color:transparent}
+.login-btn{flex-shrink:0;font:inherit;font-size:.82rem;font-weight:900;color:#fff;background:var(--grad);border:0;padding:.55rem 1rem;border-radius:999px;cursor:pointer;min-height:40px;box-shadow:0 10px 24px rgba(255,77,141,.4)}
+.top-right{display:flex;align-items:center;gap:.5rem}
+@media(max-width:480px){.quota-pill{display:none}.quota-pill.in-card{display:inline-block}}
+.quota-line{text-align:center;margin-top:.9rem}
+.modal-back{position:fixed;inset:0;background:rgba(8,2,18,.72);backdrop-filter:blur(8px);display:none;align-items:flex-end;justify-content:center;z-index:50;padding:0}
+.modal-back.open{display:flex}
+.modal{width:100%;max-width:480px;max-height:92vh;overflow:auto;background:linear-gradient(165deg,#2a1247,#170a2e 70%);border:1px solid var(--line);border-radius:30px 30px 0 0;padding:1.7rem 1.4rem 1.5rem;box-shadow:0 -20px 70px rgba(0,0,0,.6);animation:sheet .35s ease both;position:relative}
+@media(min-width:560px){.modal-back{align-items:center;padding:1rem}.modal{border-radius:30px}}
+@keyframes sheet{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.modal:before{content:"";position:absolute;inset:0 0 auto;height:5px;border-radius:30px 30px 0 0;background:var(--grad)}
+.modal .lock{width:58px;height:58px;display:grid;place-items:center;font-size:1.7rem;border-radius:19px;background:var(--grad);box-shadow:0 14px 32px rgba(255,77,141,.5);margin-bottom:.9rem}
+.modal h2{font-size:1.55rem;letter-spacing:-.5px;margin-bottom:.35rem}
+.modal h2 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.modal .sub{color:var(--muted);font-size:.97rem}
+.benefits{list-style:none;margin:1.1rem 0}
+.benefits li{display:flex;gap:.65rem;align-items:flex-start;color:var(--ink);font-weight:600;margin:.6rem 0}
+.benefits li span{flex-shrink:0;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:rgba(52,211,153,.18);color:#34d399;font-size:.85rem;font-weight:900}
+.google-btn{display:flex;align-items:center;justify-content:center;gap:.7rem;width:100%;min-height:58px;border:0;border-radius:17px;background:#fff;color:#1f1f1f;font:inherit;font-size:1.05rem;font-weight:800;cursor:pointer;box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.google-btn .g{font-size:1.35rem;font-weight:900;background:linear-gradient(90deg,#4285f4,#ea4335 45%,#fbbc05 70%,#34a853);-webkit-background-clip:text;background-clip:text;color:transparent}
+.or{display:flex;align-items:center;gap:.8rem;color:var(--soft);font-size:.85rem;font-weight:700;margin:1.05rem 0}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.email-row{display:flex;gap:.55rem}
+.email-row input{flex:1;min-width:0;min-height:54px;padding:.8rem 1rem;border-radius:16px;border:1.5px solid var(--line);background:rgba(255,255,255,.88);color:var(--ink);font:inherit}
+.email-row button{flex-shrink:0;font:inherit;font-weight:900;color:#fff;background:var(--grad);border:0;border-radius:16px;padding:0 1.15rem;cursor:pointer;min-height:54px}
+.modal .later{display:block;width:100%;margin-top:1rem;background:none;border:0;color:var(--soft);font:inherit;font-weight:700;cursor:pointer;padding:.6rem}
+.auth-msg{display:none;margin-top:.9rem;background:rgba(255,176,32,.13);border:1px solid rgba(255,176,32,.4);color:#ffd166;border-radius:15px;padding:.75rem .95rem;font-size:.92rem;font-weight:600}
+.auth-msg.show{display:block}
+.modal .fine{color:var(--soft);font-size:.8rem;text-align:center;margin-top:.7rem}
+
+/* === Lively animation layer === */
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:
+ radial-gradient(420px 320px at 20% 25%,rgba(255,77,141,.34),transparent 65%),
+ radial-gradient(460px 340px at 82% 35%,rgba(139,92,246,.36),transparent 65%),
+ radial-gradient(380px 300px at 55% 85%,rgba(255,176,32,.26),transparent 65%);
+ animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-2%,-1%,0) scale(1)}50%{transform:translate3d(2%,2%,0) scale(1.07)}to{transform:translate3d(-1%,3%,0) scale(1.03)}}
+.hero h1 .grad,.section-title .grad,.logo span{background-size:220% auto;animation:gradmove 5s linear infinite}
+@keyframes gradmove{to{background-position:220% center}}
+.rotator{margin:1.05rem auto 0;max-width:560px;font-weight:700;color:#ffe3ef;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:999px;padding:.6rem 1.1rem;min-height:48px;display:flex;align-items:center;justify-content:center}
+.rotator .cursor{display:inline-block;width:2px;height:1.05em;background:#ffb020;margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.chips .chip{animation:floaty 3.6s ease-in-out infinite alternate}
+.chips .chip:nth-child(2n){animation-delay:.7s}.chips .chip:nth-child(3n){animation-delay:1.3s}.chips .chip:nth-child(5n){animation-delay:.4s}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.chip:active,.cat-chip:active{transform:scale(.93)}
+.cat-chip.active{animation:chippop .35s ease}
+@keyframes chippop{40%{transform:scale(1.14)}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:45%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-60%}85%,100%{left:130%}}
+#gen-form .btn{animation:btnpulse 2.4s ease-in-out infinite}
+@keyframes btnpulse{50%{box-shadow:0 20px 52px rgba(255,77,141,.68)}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+.result{animation-delay:calc(var(--i,0)*55ms)}
+.copy{position:relative;overflow:visible}
+.spark{position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;pointer-events:none;animation:sparkfly .7s ease-out forwards}
+@keyframes sparkfly{to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.tool-head .spark{animation:sparkpulse 2.2s ease-in-out infinite}
+@keyframes sparkpulse{50%{transform:scale(1.1) rotate(8deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* === Theme A "Rang Glass" (final, Kashan approved) === */
+.orb{position:fixed;border-radius:50%;filter:blur(46px);opacity:.75;z-index:0;pointer-events:none;animation:orbdrift 11s ease-in-out infinite alternate}
+.o1{width:340px;height:340px;background:#ffb020;top:-90px;left:-90px}.o2{width:380px;height:380px;background:#ff5fa2;top:24%;right:-150px;animation-delay:2s}.o3{width:320px;height:320px;background:#38bdf8;bottom:-110px;left:18%;animation-delay:4s}.o4{width:240px;height:240px;background:#a78bfa;top:58%;left:-110px;animation-delay:1s}
+@keyframes orbdrift{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,60px) scale(1.16)}}
+header,main,footer{position:relative;z-index:1}
+.topbar{background:rgba(255,255,255,.66)}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.72),rgba(255,255,255,.45));box-shadow:0 26px 60px rgba(190,24,93,.16)}
+.tile{background:linear-gradient(160deg,rgba(255,255,255,.7),rgba(255,255,255,.42))}
+.chip{background:rgba(255,255,255,.66)}
+.chip:hover{background:rgba(255,255,255,.92)}
+.cat-chip.active{background:var(--grad)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 8px 20px rgba(255,46,136,.4)}
+.result{background:rgba(255,255,255,.8)}
+.copy{color:#9d174d;border-color:rgba(255,46,136,.45);background:rgba(255,46,136,.08)}
+a{color:#c2185b}
+footer a{color:#c2185b}
+.tile a{color:#c2185b}
+.updated{color:#9a3412;background:rgba(255,122,24,.14);border-color:rgba(255,122,24,.4)}
+.rotator{color:#7c2d12;background:rgba(255,255,255,.72)}
+.quota-pill{color:#9d174d;background:rgba(255,255,255,.75);border-color:rgba(255,46,136,.45)}
+.modal{background:linear-gradient(165deg,#fff7ed,#ffe4f1 70%)}
+.auth-msg{color:#9a3412}
+.benefits li span{color:#059669}
+.urdu-line{font-size:21px;font-weight:800;margin-top:12px;color:#e11d78}
+.stage{position:relative;margin:30px auto 6px;width:250px}
+.phone{width:250px;height:430px;border-radius:38px;padding:12px;background:#111;box-shadow:0 34px 70px rgba(0,0,0,.35);animation:phonefloat 5s ease-in-out infinite;position:relative;z-index:2}
+@keyframes phonefloat{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-14px) rotate(1.2deg)}}
+.screen{height:100%;border-radius:29px;overflow:hidden;position:relative;background:linear-gradient(165deg,#ff9a3d,#ff2e88 52%,#6d28d9);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 18px;text-align:left}
+.screen:before{content:"";position:absolute;inset:0;background:radial-gradient(300px 200px at 80% 8%,rgba(255,255,255,.5),transparent 60%),linear-gradient(180deg,transparent 34%,rgba(0,0,0,.62))}
+.screen>*{position:relative;z-index:2}
+.reeltag{align-self:flex-start;background:rgba(255,255,255,.92);color:#111;font-weight:900;font-size:12px;padding:5px 11px;border-radius:999px;margin-bottom:auto}
+.hookbig{font-size:27px;font-weight:900;line-height:1.18;text-shadow:0 3px 16px rgba(0,0,0,.45);min-height:96px}
+.hooksub{font-size:14px;font-weight:700;opacity:.94;margin-top:8px}
+.pbar{height:5px;border-radius:99px;background:rgba(255,255,255,.35);margin-top:16px;overflow:hidden}
+.pbar i{display:block;height:100%;width:40%;border-radius:99px;background:#fff;animation:pbarmove 4.5s ease-in-out infinite}
+@keyframes pbarmove{0%{width:6%}55%{width:72%}100%{width:6%}}
+.float{position:absolute;z-index:3;font-weight:900;font-size:14px;padding:11px 15px;border-radius:18px;background:rgba(255,255,255,.9);color:#241036;box-shadow:0 16px 36px rgba(0,0,0,.2);animation:floatbob 3.6s ease-in-out infinite;white-space:nowrap}
+@keyframes floatbob{0%,100%{transform:translateY(0) rotate(var(--r,-4deg))}50%{transform:translateY(-12px) rotate(var(--r,-4deg))}}
+.f1{left:-86px;top:78px;--r:-6deg}.f2{right:-84px;top:118px;--r:5deg;animation-delay:.7s}.f3{left:-96px;bottom:262px;--r:4deg;animation-delay:1.3s}.f4{right:-78px;bottom:30px;--r:-5deg;animation-delay:1.9s}
+@media(max-width:560px){.f1{left:-30px}.f2{right:-30px}.f3{left:-46px}.f4{right:-24px}.float{font-size:12.5px;padding:9px 12px}}
+.stats{display:flex;justify-content:center;gap:10px;margin:26px auto 4px;max-width:560px}
+.stat{flex:1;padding:14px 6px;border-radius:20px;background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.75);backdrop-filter:blur(14px)}
+.stat b{display:block;font-size:23px;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:12.5px;font-weight:800;color:var(--soft)}
+.marquee{overflow:hidden;margin:8px -1rem 1.6rem;padding:14px 0;background:var(--grad);transform:rotate(-1.4deg) scale(1.03);border-radius:14px}
+.mtrack{display:flex;gap:34px;width:max-content;animation:mscroll 26s linear infinite;color:#fff;font-weight:900;font-size:16px;white-space:nowrap}
+@keyframes mscroll{to{transform:translateX(-50%)}}
+.sticky-cta{position:fixed;left:14px;right:14px;bottom:14px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 20px;border-radius:24px;background:rgba(255,255,255,.82);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.8);box-shadow:0 22px 50px rgba(190,24,93,.28)}
+.sticky-cta b{font-size:15.5px;color:#241036}.sticky-cta span{display:block;font-size:12.5px;color:#6b5583;font-weight:800}
+.sticky-cta button{border:0;cursor:pointer;font:inherit;font-weight:900;color:#fff;background:var(--grad);padding:14px 20px;border-radius:17px;box-shadow:0 12px 28px rgba(255,46,136,.4)}
+@media(min-width:760px){.sticky-cta{left:50%;right:auto;transform:translateX(-50%);width:560px}}
+body{padding-bottom:96px}
+@media(prefers-reduced-motion:reduce){.orb,.phone,.float,.mtrack,.pbar i{animation:none!important}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSMPV6HQ80"></script>
@@ -60,30 +243,75 @@ footer a{color:var(--accent);text-decoration:none;font-weight:700}
   gtag('config', 'G-BSMPV6HQ80');
 </script>
 </head>
-<body>
+<body><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div>
 <header>
-  <div class="logo">Hook<span>Banao</span></div>
-  <p class="tagline">Topic likho, ready hooks, captions aur hashtags copy karo.<br>Roman Urdu, Urdu aur English — TikTok, Instagram Reels aur YouTube Shorts ke liye. Free, no login.</p>
+  <div class="topbar">
+    <div class="logo">Hook<span>Banao</span></div>
+    <span class="top-right"><span class="quota-pill" id="quota-pill">Aaj ke free: 5 baqi</span><button class="login-btn" id="login-open" type="button">Login</button></span>
+  </div>
+  <div class="hero">
+    <span class="badge"><i></i> TikTok · Instagram Reels · YouTube Shorts</span>
+    <h1>Video achhi hai,<br><span class="grad">hook kamzor hai?</span></h1>
+    <p class="tagline">Topic likho — <b>10 mazboot hooks</b>, captions, keywords aur hashtag sets copy karo. <b>26 categories</b>, hazaaron combinations, Roman Urdu, Urdu aur English mein.</p>
+    <p class="rotator" aria-hidden="true">“<span id="rot-text">Raat ke 3 baje neend kyun nahi aati?</span><span class="cursor"></span>”</p>
+    <div class="chips" aria-label="Try an example topic">
+      <button class="chip" type="button" data-topic="dil tootna">💔 dil tootna</button>
+      <button class="chip" type="button" data-topic="sabr">🤲 sabr</button>
+      <button class="chip" type="button" data-topic="mohabbat">❤️ mohabbat</button>
+      <button class="chip" type="button" data-topic="paisa bachana">💰 paisa bachana</button>
+      <button class="chip" type="button" data-topic="akela pan">🌙 akela pan</button>
+    </div>
+    <p class="urdu-line">اب ہر ریل دھماکہ کرے گی 🔥</p>
+    <div class="stage">
+      <div class="float f1">💔 Dil Tootna</div><div class="float f2">🔥 Viral Hook</div><div class="float f3">#️⃣ Hashtags Ready</div><div class="float f4">✨ 1-Tap Copy</div>
+      <div class="phone"><div class="screen"><div class="reeltag">▶ REEL · 0:07</div><div class="hookbig" id="hookbig"></div><div class="hooksub">HookBanao se banaya ✨ · @mkayzee__</div><div class="pbar"><i></i></div></div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-n="26" data-suf="">0</b><span>Categories</span></div>
+      <div class="stat"><b data-n="100" data-suf="K+">0</b><span>Combinations</span></div>
+      <div class="stat"><b data-n="3" data-suf="">0</b><span>Zubanein</span></div>
+      <div class="stat"><b data-n="10" data-suf="s">0</b><span>Mein Ready</span></div>
+    </div>
+  </div>
 </header>
 <main>
-  <section class="card" aria-label="Hook generator">
+  <section class="card tool-card" aria-label="Hook generator">
+    <div class="tool-head"><div class="spark">✨</div><div><h2>Apna hook banao</h2><p>Bas topic likho, baaki HookBanao kar dega.</p></div></div>
     <form id="gen-form">
+      <label>Category jaldi choose karo</label>
+      <div class="chips cat-chips chip-scroll"><button class="chip cat-chip " type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip " type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip " type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip " type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip " type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip " type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip " type="button" data-cat="money">💰 Money</button><button class="chip cat-chip " type="button" data-cat="business">💼 Business</button><button class="chip cat-chip " type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip " type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip " type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip " type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip " type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip " type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip " type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip " type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip " type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip " type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip " type="button" data-cat="study">📚 Study</button><button class="chip cat-chip " type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip " type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip " type="button" data-cat="news">📰 News</button><button class="chip cat-chip " type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip " type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip " type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip " type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <label for="topic">Video ka topic / keyword</label>
       <input type="text" id="topic" placeholder="e.g. dil tootna, paisa, subah ki aadat, mohabbat" maxlength="60" required>
       <div class="grid">
         <div>
           <label for="category">Category</label>
           <select id="category">
-            <option value="heartbreak">Heartbreak</option>
-            <option value="love">Love</option>
-            <option value="loneliness">Loneliness</option>
-            <option value="motivation">Motivation</option>
-            <option value="money">Money</option>
-            <option value="news">News</option>
-            <option value="comedy">Comedy</option>
-            <option value="deep">Deep Thoughts</option>
-            <option value="business">Business</option>
-            <option value="fitness">Fitness</option>
+            <option value="heartbreak">💔 Heartbreak</option>
+            <option value="love">❤️ Love</option>
+            <option value="sad">😢 Sad</option>
+            <option value="loneliness">🌙 Loneliness</option>
+            <option value="motivation">🔥 Motivation</option>
+            <option value="success">🏆 Success</option>
+            <option value="money">💰 Money</option>
+            <option value="business">💼 Business</option>
+            <option value="comedy">😂 Comedy</option>
+            <option value="attitude">😎 Attitude</option>
+            <option value="friendship">🤝 Friendship</option>
+            <option value="family">🏠 Family</option>
+            <option value="islamic">🤲 Islamic / Deen</option>
+            <option value="poetry">📜 Poetry / Shayari</option>
+            <option value="birthday">🎂 Birthday</option>
+            <option value="travel">✈️ Travel</option>
+            <option value="food">🍛 Food</option>
+            <option value="fitness">💪 Fitness</option>
+            <option value="study">📚 Study</option>
+            <option value="gaming">🎮 Gaming</option>
+            <option value="tech">🤖 Tech / AI</option>
+            <option value="news">📰 News</option>
+            <option value="cricket">🏏 Cricket / Sports</option>
+            <option value="beauty">💄 Beauty / Fashion</option>
+            <option value="nature">🌧️ Nature</option>
+            <option value="deep">💭 Deep Thoughts</option>
           </select>
         </div>
         <div>
@@ -112,26 +340,69 @@ footer a{color:var(--accent);text-decoration:none;font-weight:700}
           </select>
         </div>
       </div>
-      <button class="btn" type="submit">Hooks Banao</button>
+      <button class="btn" type="submit">✨ Hooks Banao — Free</button>
+      <p class="quota-line"><span class="quota-pill in-card" id="quota-pill-card">Aaj ke free: 5 baqi</span></p>
+      <p class="mini-note">Pehle 5 free · Login se roz 50 · Sab tumhare phone mein banta hai</p>
     </form>
   </section>
 
   <section id="results" class="hidden" aria-live="polite">
-    <div class="card">
-      <h2>Hooks <span class="hint">— pehle 3 second mein bolo ya screen par likho</span></h2>
+    <div class="card tool-card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" type="button" data-tab="hooks">🎯 Hooks</button>
+        <button class="tab" type="button" data-tab="captions">💬 Captions</button>
+        <button class="tab" type="button" data-tab="keywords">🔑 Keywords</button>
+        <button class="tab" type="button" data-tab="hashtags">#️⃣ Hashtags</button>
+      </div>
+<div class="tab-panel active" id="panel-hooks">
+      <p class="panel-label">🎯 <span class="grad">Hooks Categories</span> — 26 categories</p>
+      <p class="panel-hint">Har category ke apne hooks — pehle 3 second mein bolo ya screen par likho.</p>
+      <div class="chips chip-scroll"><button class="chip cat-chip tab-cat" type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip tab-cat" type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip tab-cat" type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip tab-cat" type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip tab-cat" type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip tab-cat" type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip tab-cat" type="button" data-cat="money">💰 Money</button><button class="chip cat-chip tab-cat" type="button" data-cat="business">💼 Business</button><button class="chip cat-chip tab-cat" type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip tab-cat" type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip tab-cat" type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip tab-cat" type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip tab-cat" type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip tab-cat" type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip tab-cat" type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip tab-cat" type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip tab-cat" type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip tab-cat" type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip tab-cat" type="button" data-cat="study">📚 Study</button><button class="chip cat-chip tab-cat" type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip tab-cat" type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip tab-cat" type="button" data-cat="news">📰 News</button><button class="chip cat-chip tab-cat" type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip tab-cat" type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip tab-cat" type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip tab-cat" type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <div id="hooks"></div>
-    </div>
-    <div class="card">
-      <h2>Captions <span class="hint">— copy karke post mein paste karo</span></h2>
+      <button class="btn secondary shuffle-btn" type="button">🔀 Aur Naye Hooks Do (Shuffle)</button>
+    </div><div class="tab-panel" id="panel-captions">
+      <p class="panel-label">💬 <span class="grad">Captions Categories</span> — 26 categories</p>
+      <p class="panel-hint">Har category ke apne captions — copy karke post mein paste karo.</p>
+      <div class="chips chip-scroll"><button class="chip cat-chip tab-cat" type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip tab-cat" type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip tab-cat" type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip tab-cat" type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip tab-cat" type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip tab-cat" type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip tab-cat" type="button" data-cat="money">💰 Money</button><button class="chip cat-chip tab-cat" type="button" data-cat="business">💼 Business</button><button class="chip cat-chip tab-cat" type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip tab-cat" type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip tab-cat" type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip tab-cat" type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip tab-cat" type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip tab-cat" type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip tab-cat" type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip tab-cat" type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip tab-cat" type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip tab-cat" type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip tab-cat" type="button" data-cat="study">📚 Study</button><button class="chip cat-chip tab-cat" type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip tab-cat" type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip tab-cat" type="button" data-cat="news">📰 News</button><button class="chip cat-chip tab-cat" type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip tab-cat" type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip tab-cat" type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip tab-cat" type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <div id="captions"></div>
-    </div>
-    <div class="card">
-      <h2>Hashtag Sets <span class="hint">— har set mein zyada se zyada 5, spam nahi</span></h2>
+      <button class="btn secondary shuffle-btn" type="button">🔀 Aur Naye Captions Do (Shuffle)</button>
+    </div><div class="tab-panel" id="panel-keywords">
+      <p class="panel-label">🔑 <span class="grad">Keywords Categories</span> — 26 categories</p>
+      <p class="panel-hint">Har category ke apne search keywords — caption aur video text mein naturally rakho.</p>
+      <div class="chips chip-scroll"><button class="chip cat-chip tab-cat" type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip tab-cat" type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip tab-cat" type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip tab-cat" type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip tab-cat" type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip tab-cat" type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip tab-cat" type="button" data-cat="money">💰 Money</button><button class="chip cat-chip tab-cat" type="button" data-cat="business">💼 Business</button><button class="chip cat-chip tab-cat" type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip tab-cat" type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip tab-cat" type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip tab-cat" type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip tab-cat" type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip tab-cat" type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip tab-cat" type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip tab-cat" type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip tab-cat" type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip tab-cat" type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip tab-cat" type="button" data-cat="study">📚 Study</button><button class="chip cat-chip tab-cat" type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip tab-cat" type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip tab-cat" type="button" data-cat="news">📰 News</button><button class="chip cat-chip tab-cat" type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip tab-cat" type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip tab-cat" type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip tab-cat" type="button" data-cat="deep">💭 Deep Thoughts</button></div>
+      <div id="keywords"></div>
+      <button class="btn secondary shuffle-btn" type="button">🔀 Aur Naye Keywords Do (Shuffle)</button>
+    </div><div class="tab-panel" id="panel-hashtags">
+      <p class="panel-label">#️⃣ <span class="grad">Hashtags Categories</span> — 26 categories</p>
+      <p class="panel-hint">Har category ke apne hashtag sets — har set mein zyada se zyada 5, spam nahi.</p>
+      <div class="chips chip-scroll"><button class="chip cat-chip tab-cat" type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip tab-cat" type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip tab-cat" type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip tab-cat" type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip tab-cat" type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip tab-cat" type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip tab-cat" type="button" data-cat="money">💰 Money</button><button class="chip cat-chip tab-cat" type="button" data-cat="business">💼 Business</button><button class="chip cat-chip tab-cat" type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip tab-cat" type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip tab-cat" type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip tab-cat" type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip tab-cat" type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip tab-cat" type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip tab-cat" type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip tab-cat" type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip tab-cat" type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip tab-cat" type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip tab-cat" type="button" data-cat="study">📚 Study</button><button class="chip cat-chip tab-cat" type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip tab-cat" type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip tab-cat" type="button" data-cat="news">📰 News</button><button class="chip cat-chip tab-cat" type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip tab-cat" type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip tab-cat" type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip tab-cat" type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <div id="hashtags"></div>
-      <button class="btn secondary" id="regen" type="button">Aur Naye Hooks Do (Shuffle)</button>
       <p class="disclaimer">Note: Ye tool hooks aur captions likhne mein madad karta hai. Views ya viral hone ki koi guarantee nahi — video ki quality, pehle 3 second aur regular posting hi asal kaam hai. Hashtags apni video se related hi rakho.</p>
+      <button class="btn secondary shuffle-btn" type="button">🔀 Aur Naye Hashtags Do (Shuffle)</button>
+    </div>
     </div>
   </section>
+  <div class="marquee" aria-hidden="true"><div class="mtrack"><span>💔 Dil Tootna</span><span>❤️ Mohabbat</span><span>😢 Udasi</span><span>🌙 Tanhai</span><span>🔥 Motivation</span><span>🏆 Kamyabi</span><span>💰 Paisa</span><span>💼 Business</span><span>😂 Comedy</span><span>😎 Attitude</span><span>🤝 Dosti</span><span>👨‍👩‍👧 Khandan</span><span>🕌 Deen</span><span>📜 Shayari</span><span>🎂 Saalgirah</span><span>✈️ Safar</span><span>🍔 Khana</span><span>💪 Fitness</span><span>📚 Parhai</span><span>🎮 Gaming</span><span>🤖 Tech / AI</span><span>📰 Khabar</span><span>🏏 Cricket</span><span>💄 Beauty</span><span>🌿 Nature</span><span>🧠 Gehri Soch</span><span>💔 Dil Tootna</span><span>❤️ Mohabbat</span><span>😢 Udasi</span><span>🌙 Tanhai</span><span>🔥 Motivation</span><span>🏆 Kamyabi</span><span>💰 Paisa</span><span>💼 Business</span><span>😂 Comedy</span><span>😎 Attitude</span><span>🤝 Dosti</span><span>👨‍👩‍👧 Khandan</span><span>🕌 Deen</span><span>📜 Shayari</span><span>🎂 Saalgirah</span><span>✈️ Safar</span><span>🍔 Khana</span><span>💪 Fitness</span><span>📚 Parhai</span><span>🎮 Gaming</span><span>🤖 Tech / AI</span><span>📰 Khabar</span><span>🏏 Cricket</span><span>💄 Beauty</span><span>🌿 Nature</span><span>🧠 Gehri Soch</span></div></div>
+  <h2 class="section-title">Kaise kaam karta hai? <span class="grad">Bas 3 step</span></h2>
+  <div class="steps">
+    <div class="tile"><div class="icon">✍️</div><h3>1. Topic likho</h3><p>Video kis baare mein hai? Dil tootna, sabr, paisa — jo bhi ho, ek-do lafz kaafi hain.</p></div>
+    <div class="tile"><div class="icon">🎯</div><h3>2. Style choose karo</h3><p>26 categories mein se choose karo — love, comedy, cricket, deen, gaming aur bohot kuch. Phir language aur tone.</p></div>
+    <div class="tile"><div class="icon">📋</div><h3>3. Copy &amp; post karo</h3><p>10 hooks, 5 captions aur hashtag sets ready. Ek tap mein copy, seedha video par lagao.</p></div>
+  </div>
+
+  <h2 class="section-title">Creators ke liye <span class="grad">khaas banaya</span></h2>
+  <div class="features">
+    <div class="tile"><div class="icon">🇵🇰</div><h3>Urdu + Roman Urdu</h3><p>English tools bohot hain. HookBanao hamari apni zubaan ke liye hai — Urdu script bhi, Roman Urdu bhi.</p></div>
+    <div class="tile"><div class="icon">⚡</div><h3>Pehle 3 second</h3><p>Har hook pehli line ke liye banaya gaya hai, jahan viewer rukta hai ya scroll kar jata hai.</p></div>
+    <div class="tile"><div class="icon">🏷️</div><h3>Hazaaron combinations</h3><p>Har category ke apne hooks, captions, keywords aur hashtag banks. Shuffle dabao, har dafa naye milenge — repeat nahi.</p></div>
+  </div>
+
+  <h2 class="section-title">Free guides <span class="grad">bhi parho</span></h2>
+  <div class="guides">
+    <div class="tile"><div class="icon">🔥</div><h3>40 Urdu Reel Hooks</h3><p>Heartbreak, sabr, motivation aur deep thoughts ke ready hooks.</p><p style="margin-top:.6rem"><a href="urdu-reel-hooks.html">Hooks dekho →</a></p></div>
+    <div class="tile"><div class="icon">⏱️</div><h3>Pehle 3 Second</h3><p>Log rukte kyun hain aur scroll kyun karte hain — poori guide.</p><p style="margin-top:.6rem"><a href="first-3-seconds.html">Guide parho →</a></p></div>
+    <div class="tile"><div class="icon">💬</div><h3>Caption Guide</h3><p>Kam lafz, zyada asar: caption aur hashtag likhne ka sahi tareeqa.</p><p style="margin-top:.6rem"><a href="caption-hashtag-guide.html">Guide parho →</a></p></div>
+  </div>
 
   <section class="card faq" aria-label="Frequently asked questions">
     <h2>Aksar Sawal (FAQ)</h2>
@@ -144,69 +415,125 @@ footer a{color:var(--accent);text-decoration:none;font-weight:700}
     <h3>کیا یہ ٹول اردو رسم الخط میں بھی کام کرتا ہے؟</h3>
     <p>جی ہاں، Language میں "Urdu (اردو)" منتخب کریں، ہکس اور کیپشن اردو رسم الخط میں ملیں گے۔</p>
     <h3>Is HookBanao free? Login chahiye?</h3>
-    <p>Yes, completely free and no login. Everything runs in your browser; your topic is not sent anywhere.</p>
+    <p>Shuru karna free hai: har roz 5 generates bina login ke. Uske baad limit lag jati hai — login karne se roz 50 generates milte hain. Agle din free limit khud phir khul jati hai.</p>
     <h3>YouTube Shorts ke liye caption kaise likhein?</h3>
     <p>Platform mein "YouTube Shorts" choose karo, captions mein subscribe wali line khud shamil ho jayegi aur hashtags Shorts ke hisaab se honge.</p>
   </section>
 </main>
+
+<div class="sticky-cta"><div><b>Hook banana hai?</b><span>Roz 5 free · Login se 50</span></div><button type="button" onclick="document.querySelector('.tool-card').scrollIntoView({behavior:'smooth'})">✨ Banao</button></div>
+<div class="modal-back" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+  <div class="modal">
+    <div class="lock">🔓</div>
+    <h2 id="login-title">Aaj ki free limit <span class="grad">khatam!</span></h2>
+    <p class="sub">Login karo, limit khul jayegi — aur roz zyada hooks, captions, keywords aur hashtags banao.</p>
+    <ul class="benefits">
+      <li><span>✓</span>Roz <b>&nbsp;50 generates&nbsp;</b> (guest sirf 5)</li>
+      <li><span>✓</span>Saari 26 categories, har tab mein</li>
+      <li><span>✓</span>Pasandeeda hooks save karna (login ke saath jald)</li>
+    </ul>
+    <button class="google-btn" id="google-login" type="button"><span class="g">G</span> Google se login karo</button>
+    <div class="or">ya email se</div>
+    <form class="email-row" id="email-login-form">
+      <input type="email" id="login-email" placeholder="tumhara@email.com" autocomplete="email" required>
+      <button type="submit">Link bhejo</button>
+    </form>
+    <p class="auth-msg" id="auth-msg"></p>
+    <button class="later" id="login-later" type="button">Theek hai, kal phir aaunga — free limit kal khul jayegi</button>
+    <p class="fine">Password hum kabhi nahi maangte. Login Google ya email link se hota hai.</p>
+  </div>
+</div>
 <footer>
-  HookBanao — made by <a href="https://www.instagram.com/mkayzee__/" rel="noopener">Mkayzee</a> — creators ke liye, creators ki taraf se.
-  <nav style="margin-top:.6rem;font-size:.88rem"><a href="urdu-reel-hooks.html" style="font-weight:400">Urdu Reel Hooks</a> · <a href="first-3-seconds.html" style="font-weight:400">First 3 Seconds</a> · <a href="caption-hashtag-guide.html" style="font-weight:400">Caption Guide</a> · <a href="about.html" style="font-weight:400">About</a> · <a href="privacy.html" style="font-weight:400">Privacy Policy</a> · <a href="terms.html" style="font-weight:400">Terms of Use</a> · <a href="contact.html" style="font-weight:400">Contact</a></nav>
+  <div class="foot-logo">Hook<span>Banao</span></div>
+  Made by <a href="https://www.instagram.com/mkayzee__/" rel="noopener">Mkayzee</a> — creators ke liye, creators ki taraf se.
+  <nav><a href="urdu-reel-hooks.html">Urdu Reel Hooks</a> · <a href="first-3-seconds.html">First 3 Seconds</a> · <a href="caption-hashtag-guide.html">Caption Guide</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="contact.html">Contact</a></nav>
 </footer>
 
 <script>
 // === LOGIC START ===
 const HookBanao = (() => {
-  const CATEGORIES = {
-    heartbreak:{roman:"dil tootna",urdu:"دل ٹوٹنا",english:"heartbreak",tags:["#heartbreak","#sadstatus","#brokenheart","#dard","#urduquotes"],search:["#heartbreakquotes","#sadreels","#emotionalstatus"]},
-    love:{roman:"mohabbat",urdu:"محبت",english:"love",tags:["#love","#mohabbat","#lovestatus","#romantic","#urduquotes"],search:["#lovequotes","#romanticstatus","#mohabbatquotes"]},
-    loneliness:{roman:"tanhai",urdu:"تنہائی",english:"loneliness",tags:["#lonely","#tanhai","#alone","#sadstatus","#deepthoughts"],search:["#lonelinessquotes","#alonequotes","#tanhaiquotes"]},
-    motivation:{roman:"hosla",urdu:"حوصلہ",english:"motivation",tags:["#motivation","#success","#nevergiveup","#mindset","#urduquotes"],search:["#motivationalquotes","#successmindset","#dailymotivation"]},
-    money:{roman:"paisa",urdu:"پیسہ",english:"money",tags:["#money","#finance","#savingmoney","#personalfinance","#moneytips"],search:["#moneysavingtips","#financetips","#budgeting"]},
-    news:{roman:"khabar",urdu:"خبر",english:"news",tags:["#news","#breakingnews","#pakistan","#latestnews","#updates"],search:["#pakistannews","#newsupdate","#headlines"]},
-    comedy:{roman:"hansi",urdu:"ہنسی",english:"comedy",tags:["#comedy","#funny","#funnyvideos","#hansi","#memes"],search:["#funnyreels","#comedyshorts","#funnyurdu"]},
-    deep:{roman:"gehri soch",urdu:"گہری سوچ",english:"deep thoughts",tags:["#deepthoughts","#quotes","#urduquotes","#lifequotes","#soch"],search:["#deepquotes","#lifequotesdaily","#urduadab"]},
-    business:{roman:"karobar",urdu:"کاروبار",english:"business",tags:["#business","#entrepreneur","#smallbusiness","#businesstips","#startup"],search:["#businesstipsurdu","#entrepreneurmindset","#onlinebusiness"]},
-    fitness:{roman:"sehat",urdu:"صحت",english:"fitness",tags:["#fitness","#workout","#health","#gym","#fitlife"],search:["#fitnessmotivation","#homeworkout","#healthtips"]}
+  // [roman label, urdu label, english label, hashtags, search hashtags, keywords, roman angles]
+  const RAW = {
+    heartbreak:["dil tootna","دل ٹوٹنا","heartbreak","heartbreak,sadstatus,brokenheart,dard,urduquotes,heartbroken,sadlove,emotional","heartbreakquotes,sadreels,emotionalstatus,brokenheartstatus","heartbreak status, sad love quotes, dil tootne ki shayari, broken heart video, emotional reels","aakhri message jo delete nahi hua;woh shakhs jo wapas nahi aaya;raat bhar jaagne wali yaad;chup chaap sehna padne wala dard"],
+    love:["mohabbat","محبت","love","love,mohabbat,lovestatus,romantic,urduquotes,ishq,loveyou,couplegoals","lovequotes,romanticstatus,mohabbatquotes,lovevideo","mohabbat status, love quotes urdu, romantic reels, ishq shayari, couple video","pehli nazar wali mohabbat;us ki ek muskurahat;haath thaam kar chalna;dil ki woh baat jo boli nahi gayi"],
+    sad:["udaasi","اداسی","sadness","sad,sadstatus,udaas,dard,emotional,sadquotes,tanhai,alone","sadquotes,sadstatusvideo,emotionalreels,udaasstatus","sad status, udaas shayari, emotional video, dard bhari baatein, sad reels urdu","bina wajah ki udaasi;haste haste rona aa jana;dil ka bojh jo halka nahi hota;khamoshi mein chhupa dard"],
+    loneliness:["tanhai","تنہائی","loneliness","lonely,tanhai,alone,sadstatus,deepthoughts,akela,loneliness,alonequotes","lonelinessquotes,alonequotes,tanhaiquotes,akela status","tanhai status, alone quotes, akela pan shayari, lonely reels, deep alone thoughts","bheed mein bhi akela lagna;phone uthana aur rakh dena;kisi ko call karne ka dil na karna;apni hi sochon ke saath rehna"],
+    motivation:["hosla","حوصلہ","motivation","motivation,success,nevergiveup,mindset,urduquotes,hustle,goals,discipline","motivationalquotes,successmindset,dailymotivation,motivationurdu","motivation urdu, hosla afzai, success quotes, mehnat status, motivational reels","subah uth kar phir koshish karna;logon ki baaton ko peeche chhodna;chhoti jeet ka jashn;haar ke baad bhi khade rehna"],
+    success:["kamyabi","کامیابی","success","success,kamyabi,goals,achievement,winner,mindset,hustle,richmindset","successquotes,kamyabistatus,achievementvideo,successmindset","kamyabi quotes, success status urdu, goal setting, achievement reels, winner mindset","pehli kamyabi ka din;sabr ke baad mila phal;mehnat rang laana;khud par yakeen karna"],
+    money:["paisa","پیسہ","money","money,finance,savingmoney,personalfinance,moneytips,budget,investing,rich","moneysavingtips,financetips,budgeting,moneyurdu","paisa bachana, money tips urdu, saving tips, budget banana, finance basics","mahine ke aakhir mein khaali jeb;chhoti bachat ka bada faida;fazool kharchi rokna;paisa sambhal kar rakhna"],
+    business:["karobar","کاروبار","business","business,entrepreneur,smallbusiness,businesstips,startup,onlinebusiness,marketing,sales","businesstipsurdu,entrepreneurmindset,onlinebusiness,businessideas","business ideas urdu, online karobar, small business tips, startup guide, marketing tips","pehla customer milna;ghar baithe karobar shuru karna;munafa aur nuqsan ka hisaab;brand banana"],
+    comedy:["hansi","ہنسی","comedy","comedy,funny,funnyvideos,hansi,memes,funnyreels,jokes,desicomedy","funnyreels,comedyshorts,funnyurdu,desifunny","funny video urdu, comedy reels, hansi mazak, desi jokes, funny shorts","ami ki daant par hansi; doston ke saath bakwaas;galti par sab ka has padna;overacting wala scene"],
+    attitude:["attitude","رویہ","attitude","attitude,attitudestatus,royal,king,queen,swag,selfrespect,confidence","attitudequotes,attitudestatusvideo,royalattitude,selfrespectquotes","attitude status, royal attitude quotes, self respect status, confidence reels, king attitude","apni qeemat khud tay karna;jo gaya use jaane dena;khamoshi se jawab dena;apne usoolon par khade rehna"],
+    friendship:["dosti","دوستی","friendship","friendship,dosti,friends,bestfriend,yaari,friendshipgoals,dost,yaar","friendshipquotes,dostistatus,bestfriendvideo,yaariquotes","dosti status, friendship quotes urdu, best friend video, yaari shayari, dost quotes","aadhi raat ko dost ki call;mushkil waqt mein saath dena;purani yaadon par hasna;bina kahe samajh jana"],
+    family:["khandan","خاندان","family","family,maa,baap,parents,familyfirst,home,amma,abu","familystatus,maastatus,parentslove,familyvideo","maa status, baap quotes, family video, parents respect, ghar ki yaad","maa ke haath ka khana;baap ki khamosh mehnat;ghar wapas aane ki khushi;amma ki dua"],
+    islamic:["deen","دین","Islamic reminders","islamic,islamicquotes,deen,allah,quran,hadith,sabr,dua","islamicstatus,islamicreminders,deenkibaatein,quranquotes","islamic status, deen ki baatein, quran quotes urdu, dua status, sabr islamic","sajde mein sukoon milna;Allah par bharosa rakhna;dua ka qubool hona;dil ka itminan"],
+    poetry:["shayari","شاعری","poetry","shayari,urduadab,poetry,ghazal,urduquotes,shayar,adab,poetrylovers","urdushayari,shayaristatus,ghazalvideo,poetryurdu","urdu shayari, ghazal status, adab quotes, poetry reels, shayari video","ek sher jo dil ko lag gaya;lafzon mein chhupa dard;chaand raat ki shayari;purani ghazal ki yaad"],
+    birthday:["salgirah","سالگرہ","birthday","birthday,happybirthday,salgirah,birthdaywishes,celebration,cake,birthdaystatus,party","birthdaystatus,happybirthdayvideo,birthdaywishesurdu,salgirahmubarak","birthday wishes urdu, salgirah mubarak, happy birthday status, birthday video, cake cutting","cake kaatne ka lamha;doston ki surprise party;ek aur saal ki khushi;duaon bhara din"],
+    travel:["safar","سفر","travel","travel,safar,travelpakistan,mountains,nature,roadtrip,explore,wandering","travelvideo,safarstatus,pakistantravel,mountainviews","travel pakistan, safar status, mountain video, road trip reels, nature travel","pahadon ki thandi hawa;subah ka manzar dekhna;raaste ki chai; nayi jagah ki khoj"],
+    food:["khana","کھانا","food","food,khana,foodie,desifood,biryani,streetfood,recipe,yummy","foodvideo,desifoodlover,biryanilovers,streetfoodpakistan","desi khana, biryani video, street food pakistan, recipe urdu, food reels","garam biryani ki khushbu;ami ke haath ka khana;chaat ka chatpata zaiqa;chai ke saath pakode"],
+    fitness:["sehat","صحت","fitness","fitness,workout,health,gym,fitlife,exercise,weightloss,strong","fitnessmotivation,homeworkout,healthtips,gymvideo","fitness tips urdu, home workout, weight loss tips, gym motivation, sehat tips","subah ki walk ki aadat;pasine ke baad ka sukoon;pehla kilo kam hona;roz thoda thoda behtar hona"],
+    study:["parhai","پڑھائی","study","study,parhai,student,exam,education,books,focus,success","studymotivation,examstips,studentlife,parhaistatus","study tips urdu, exam preparation, student motivation, parhai status, focus tips","raat bhar jaag kar parhna;exam se pehle ki tension;result ka din;notes banana"],
+    gaming:["gaming","گیمنگ","gaming","gaming,gamer,pubg,freefire,games,esports,gamingvideos,proplayer","gamingreels,pubgvideo,freefireclips,gamerlife","gaming video, pubg clips, free fire status, gamer reels, esports pakistan","aakhri zone ki fight;headshot wala lamha;squad ke saath jeet;rank push karna"],
+    tech:["technology","ٹیکنالوجی","tech and AI","tech,ai,technology,chatgpt,aitools,mobile,apps,techurdu","aitips,techvideo,chatgpttips,aitools2026","ai tools urdu, chatgpt tips, tech news urdu, mobile tricks, ai video","AI se kaam asaan hona;phone ki chhupi setting;ek app jo waqt bachaye;future ki technology"],
+    news:["khabar","خبر","news","news,breakingnews,pakistan,latestnews,updates,headlines,worldnews,currentaffairs","pakistannews,newsupdate,headlines,latestkhabar","pakistan news, latest khabar, breaking news urdu, news update, headlines today","aaj ki badi khabar;logon ko hairan kar dene wali baat;sarkari elaan ka asar;awam par padne wala bojh"],
+    cricket:["cricket","کرکٹ","cricket","cricket,pakistancricket,psl,match,six,wicket,cricketlover,teamgreen","cricketvideo,pakistanmatch,psl2026,cricketstatus","pakistan cricket, match highlights, psl video, cricket status, sixer video","aakhri over ka suspense;chhakka lagne ki khushi;wicket girne ka shor;jeet ka jashn"],
+    beauty:["khoobsurti","خوبصورتی","beauty and fashion","beauty,makeup,fashion,skincare,style,glowup,outfit,beautytips","makeupvideo,skincaretips,fashionreels,glowupvideo","makeup tips urdu, skincare routine, fashion style, glow up video, beauty hacks","subah ki fresh look;simple makeup ka kamaal;apna style khud banana;confidence ke saath taiyaar hona"],
+    nature:["qudrat","قدرت","nature","nature,qudrat,rain,baarish,moon,chaand,sky,peaceful","naturevideo,baarishstatus,moonquotes,peacefulreels","nature video, baarish status, chaand quotes, peaceful reels, qudrat ke manzar","baarish ki pehli boond;chaand raat ka sukoon;subah ki taazi hawa;darakt ke saaye mein baithna"],
+    deep:["gehri soch","گہری سوچ","deep thoughts","deepthoughts,quotes,urduquotes,lifequotes,soch,truth,reality,mindset","deepquotes,lifequotesdaily,urduadab,deepthoughtsvideo","deep thoughts urdu, life quotes, gehri baatein, sachai quotes, soch status","zindagi ka woh sach jo der se samajh aaya;logon ki asal pehchan;waqt ka sab se bada sabak;khud se ki gayi baatein"]
   };
-  const PLATFORM_TAGS = {
-    tiktok:["#tiktok","#fyp","#foryou"],
-    instagram:["#reels","#instagramreels","#reelsinstagram"],
-    shorts:["#shorts","#youtubeshorts","#shortsvideo"]
-  };
+  const CATEGORIES = {};
+  for (const k in RAW) {
+    const r = RAW[k];
+    CATEGORIES[k] = {roman:r[0], urdu:r[1], english:r[2],
+      tags:r[3].split(",").map(t=>"#"+t.trim()),
+      search:r[4].split(",").map(t=>"#"+t.trim()),
+      keywords:r[5].split(",").map(t=>t.trim()),
+      angles:r[6].split(";").map(t=>t.trim())};
+  }
+  const PLATFORM_TAGS = {tiktok:["#tiktok","#fyp","#foryou","#tiktokpakistan"],instagram:["#reels","#instagramreels","#reelsinstagram","#viralreels"],shorts:["#shorts","#youtubeshorts","#shortsvideo","#ytshorts"]};
   const CTA = {
     roman:{tiktok:"Roz aisi videos ke liye follow kar lo.",instagram:"Roz aisi reels ke liye follow kar lo.",shorts:"Roz aisi Shorts ke liye subscribe kar lo."},
     urdu:{tiktok:"روز ایسی ویڈیوز کے لیے فالو کر لو۔",instagram:"روز ایسی ریلز کے لیے فالو کر لو۔",shorts:"روز ایسی شارٹس کے لیے سبسکرائب کر لو۔"},
     english:{tiktok:"Follow for daily videos like this.",instagram:"Follow for daily reels like this.",shorts:"Subscribe for daily Shorts like this."}
   };
-  const HOOKS = {
+  const ANGLES = {
+    urdu:["وہ لمحہ جو بھولتا نہیں","دل کو چھو جانے والی بات","چھپی ہوئی سچائی","سب کے ساتھ ہونے والا واقعہ","خاموشی میں چھپا سبق","وقت کا سکھایا ہوا سبق"],
+    english:["the moment nobody forgets","the part that hits the heart","the hidden truth","what happens to everyone","the lesson inside the silence","what time teaches us"]
+  };
+  const FRAMES = {
     roman:{
-      emotional:["{t}... ye lafz sunte hi dil ruk sa jata hai","Koi {t} ko samjhe to sahi, dard khud bol uthta hai","Raat ke 3 baje {t} yaad aaye to neend kahan aati hai","{t} ne sikha diya, har muskurahat ke peeche ek kahani hoti hai","Log kehte hain bhool jao, par {t} bhoolta kahan hai","Agar tum bhi {t} se guzre ho, ye video sirf tumhare liye hai","{t} ka dard wohi samjhega jo chup chaap seh chuka ho","Ek din {t} bhi sirf ek yaad ban jayega, bas aaj ka din mushkil hai","Dil ne kaha ruk jao, {t} ne kaha chalte raho","{t} mein jo khoya, us se zyada khud ko paaya","Kuch zakham {t} jaise hote hain, dikhte nahi, dukhte hain","Tum akelay nahi ho, {t} har dil ko kabhi na kabhi chhoota hai"],
-      bold:["Ruko! {t} ke baare mein ye sach koi nahi batata","{t} mein 90% log yehi ghalti karte hain","Agar {t} samajhna hai to pehle ye sun lo","Ye {t} wali baat tumhe hila kar rakh degi","{t}: jo dikhta hai, woh hota nahi","3 second mein {t} ka asal raaz samjho","Koi nahi bolega, main bolta hoon: {t} aise kaam karta hai","{t} par sab chup hain, aaj baat hogi","Galat samjhe the tum {t} ko, asal baat ye hai","Ye ek line {t} ke baare mein tumhari soch badal degi","{t} ka woh pehlu jo sab chhupa rahe hain","Save kar lo, {t} par ye baat dobara nahi milegi"],
-      funny:["{t} aur main, dono ek dusre se pareshan hain","Jab {t} aata hai, dimagh chhutti par chala jata hai","{t} ka scene kuch aisa hai ke hansi bhi aati hai, rona bhi","Mummy ne kaha tha {t} se door raho, hum ne suna hi nahi","{t} mein expert hoon, bas result ulta aata hai","Ye {t} hai ya comedy show, samajh nahi aata","{t} ke chakkar mein jo hua, wohi asal mazah hai","Log {t} ko serious lete hain, main popcorn le kar baitha hoon","{t} ne aaj phir wohi harkat kar di","Agar {t} ek insaan hota, to sab se zyada block hota","{t} samajhne gaya tha, khud confuse ho kar aa gaya","Ye wala {t} moment sab ke saath hota hai, maan lo"],
-      serious:["{t} par baat karna zaroori hai, aur aaj wohi baat hogi","Haqeeqat ye hai ke {t} hum sab ko mutasir karta hai","{t} ko samajhne ke liye pehle sach sunna hoga","Ye video {t} ke un pehluon par hai jin par kam baat hoti hai","{t} sirf ek lafz nahi, ek poori kahani hai","Agar {t} tumhari zindagi ka hissa hai, ye sunna zaroori hai","{t} ke baare mein woh baatein jo har kisi ko pata honi chahiyein","Waqt aa gaya hai {t} ko sanjeedgi se lene ka","{t} mein chhupa sabak har kisi ke kaam ka hai","Sawal ye nahi ke {t} kya hai, sawal ye hai ke hum kya karte hain","{t} par khamoshi ab khatam honi chahiye","Ye teen baatein {t} ke baare mein hamesha yaad rakho"]
+      emotional:["{t}... ye lafz sunte hi dil ruk sa jata hai","{a} — {t} ki asal kahani yahin hai","Raat ke 3 baje {t} yaad aaye to neend kahan aati hai","Koi {t} ko samjhe to sahi, dard khud bol uthta hai","{t} ne sikha diya, har muskurahat ke peeche ek kahani hoti hai","Log kehte hain bhool jao, par {t} bhoolta kahan hai","Agar tum bhi {t} se guzre ho, ye video sirf tumhare liye hai","{a}, aur {t} ka dard wohi samjhega jo seh chuka ho","Ek din {t} bhi sirf ek yaad ban jayega, bas aaj ka din mushkil hai","Dil ne kaha ruk jao, {t} ne kaha chalte raho","{t} mein jo khoya, us se zyada khud ko paaya","Tum akelay nahi ho, {t} har dil ko kabhi na kabhi chhoota hai","{a} yaad karke aaj bhi aankh bhar aati hai","{c} ki ye baat sirf mehsoos karne wale samjhenge"],
+      bold:["Ruko! {t} ke baare mein ye sach koi nahi batata","{t} mein 90% log yehi ghalti karte hain","Agar {t} samajhna hai to pehle ye sun lo","Ye {t} wali baat tumhe hila kar rakh degi","{t}: jo dikhta hai, woh hota nahi","3 second mein {t} ka asal raaz samjho","Koi nahi bolega, main bolta hoon: {t} aise kaam karta hai","{a} — aur sab is par chup hain, aaj baat hogi","Galat samjhe the tum {t} ko, asal baat ye hai","Ye ek line {t} ke baare mein tumhari soch badal degi","{t} ka woh pehlu jo sab chhupa rahe hain","Save kar lo, {t} par ye baat dobara nahi milegi","{c} mein jeetna hai to ye ek kaam karna hoga","Pehle ye sun lo, phir {t} par faisla karna"],
+      funny:["{t} aur main, dono ek dusre se pareshan hain","Jab {t} aata hai, dimagh chhutti par chala jata hai","{t} ka scene kuch aisa hai ke hansi bhi aati hai, rona bhi","Mummy ne kaha tha {t} se door raho, hum ne suna hi nahi","{t} mein expert hoon, bas result ulta aata hai","Ye {t} hai ya comedy show, samajh nahi aata","{a} — aur phir jo hua, wohi asal mazah hai","Log {t} ko serious lete hain, main popcorn le kar baitha hoon","{t} ne aaj phir wohi harkat kar di","Agar {t} ek insaan hota, to sab se zyada block hota","{t} samajhne gaya tha, khud confuse ho kar aa gaya","Ye wala {t} moment sab ke saath hota hai, maan lo","{c} ka ye scene dekh kar hansi rokna mushkil hai","Plan kuch tha, {t} ne kuch aur kar diya"],
+      serious:["{t} par baat karna zaroori hai, aur aaj wohi baat hogi","Haqeeqat ye hai ke {t} hum sab ko mutasir karta hai","{t} ko samajhne ke liye pehle sach sunna hoga","Ye video {t} ke un pehluon par hai jin par kam baat hoti hai","{t} sirf ek lafz nahi, ek poori kahani hai","Agar {t} tumhari zindagi ka hissa hai, ye sunna zaroori hai","{a} — {t} ki woh baat jo har kisi ko pata honi chahiye","Waqt aa gaya hai {t} ko sanjeedgi se lene ka","{t} mein chhupa sabak har kisi ke kaam ka hai","Sawal ye nahi ke {t} kya hai, sawal ye hai ke hum kya karte hain","{t} par khamoshi ab khatam honi chahiye","Ye teen baatein {t} ke baare mein hamesha yaad rakho","{c} ko halka lena sab se badi ghalti hai","Aaj {t} par wohi baat hogi jo sab taal dete hain"]
     },
     urdu:{
-      emotional:["{t} کا نام آتے ہی دل ٹھہر سا جاتا ہے","کوئی {t} کو سمجھے تو سہی، درد خود بول اٹھتا ہے","رات کے تین بجے {t} یاد آئے تو نیند کہاں آتی ہے","{t} نے سکھا دیا، ہر مسکراہٹ کے پیچھے ایک کہانی ہوتی ہے","لوگ کہتے ہیں بھول جاؤ، مگر {t} بھولتا کہاں ہے","اگر تم بھی {t} سے گزرے ہو تو یہ ویڈیو صرف تمہارے لیے ہے","{t} کا درد وہی سمجھے گا جو چپ چاپ سہہ چکا ہو","ایک دن {t} بھی صرف ایک یاد بن جائے گا، بس آج کا دن مشکل ہے","دل نے کہا رک جاؤ، {t} نے کہا چلتے رہو","{t} میں جو کھویا، اس سے زیادہ خود کو پایا","کچھ زخم {t} جیسے ہوتے ہیں، دکھائی نہیں دیتے، مگر دکھتے بہت ہیں","تم اکیلے نہیں ہو، {t} ہر دل کو کبھی نہ کبھی چھوتا ہے"],
-      bold:["رکو! {t} کے بارے میں یہ سچ کوئی نہیں بتاتا","{t} میں نوے فیصد لوگ یہی غلطی کرتے ہیں","اگر {t} سمجھنا ہے تو پہلے یہ سن لو","یہ {t} والی بات تمہیں ہلا کر رکھ دے گی","{t}: جو دکھتا ہے، وہ ہوتا نہیں","تین سیکنڈ میں {t} کا اصل راز سمجھو","کوئی نہیں بولے گا، میں بولتا ہوں: {t} ایسے کام کرتا ہے","{t} پر سب چپ ہیں، آج بات ہوگی","غلط سمجھے تھے تم {t} کو، اصل بات یہ ہے","یہ ایک جملہ {t} کے بارے میں تمہاری سوچ بدل دے گا","{t} کا وہ پہلو جو سب چھپا رہے ہیں","محفوظ کر لو، {t} پر یہ بات دوبارہ نہیں ملے گی"],
-      funny:["{t} اور میں، دونوں ایک دوسرے سے پریشان ہیں","جب {t} آتا ہے تو دماغ چھٹی پر چلا جاتا ہے","{t} کا حال کچھ ایسا ہے کہ ہنسی بھی آتی ہے اور رونا بھی","امی نے کہا تھا {t} سے دور رہو، ہم نے سنا ہی نہیں","{t} میں ماہر ہوں، بس نتیجہ الٹا آتا ہے","یہ {t} ہے یا مزاحیہ پروگرام، سمجھ نہیں آتا","{t} کے چکر میں جو ہوا، وہی اصل مزہ ہے","لوگ {t} کو سنجیدہ لیتے ہیں، میں پاپ کارن لے کر بیٹھا ہوں","{t} نے آج پھر وہی حرکت کر دی","اگر {t} انسان ہوتا تو سب سے زیادہ بلاک ہوتا","{t} سمجھنے گیا تھا، خود الجھ کر آ گیا","یہ والا {t} لمحہ سب کے ساتھ ہوتا ہے، مان لو"],
-      serious:["{t} پر بات کرنا ضروری ہے، اور آج وہی بات ہوگی","حقیقت یہ ہے کہ {t} ہم سب کو متاثر کرتا ہے","{t} کو سمجھنے کے لیے پہلے سچ سننا ہوگا","یہ ویڈیو {t} کے ان پہلوؤں پر ہے جن پر کم بات ہوتی ہے","{t} صرف ایک لفظ نہیں، ایک پوری کہانی ہے","اگر {t} تمہاری زندگی کا حصہ ہے تو یہ سننا ضروری ہے","{t} کے بارے میں وہ باتیں جو ہر کسی کو معلوم ہونی چاہئیں","وقت آ گیا ہے {t} کو سنجیدگی سے لینے کا","{t} میں چھپا سبق ہر کسی کے کام کا ہے","سوال یہ نہیں کہ {t} کیا ہے، سوال یہ ہے کہ ہم کیا کرتے ہیں","{t} پر خاموشی اب ختم ہونی چاہیے","یہ تین باتیں {t} کے بارے میں ہمیشہ یاد رکھو"]
+      emotional:["{t} کا نام آتے ہی دل ٹھہر سا جاتا ہے","{a} — {t} کی اصل کہانی یہیں ہے","رات کے تین بجے {t} یاد آئے تو نیند کہاں آتی ہے","کوئی {t} کو سمجھے تو سہی، درد خود بول اٹھتا ہے","{t} نے سکھا دیا، ہر مسکراہٹ کے پیچھے ایک کہانی ہوتی ہے","لوگ کہتے ہیں بھول جاؤ، مگر {t} بھولتا کہاں ہے","اگر تم بھی {t} سے گزرے ہو تو یہ ویڈیو صرف تمہارے لیے ہے","{a}، اور {t} کا درد وہی سمجھے گا جو سہہ چکا ہو","ایک دن {t} بھی صرف ایک یاد بن جائے گا، بس آج کا دن مشکل ہے","دل نے کہا رک جاؤ، {t} نے کہا چلتے رہو","{t} میں جو کھویا، اس سے زیادہ خود کو پایا","تم اکیلے نہیں ہو، {t} ہر دل کو کبھی نہ کبھی چھوتا ہے","{a} یاد کر کے آج بھی آنکھ بھر آتی ہے","{c} کی یہ بات صرف محسوس کرنے والے سمجھیں گے"],
+      bold:["رکو! {t} کے بارے میں یہ سچ کوئی نہیں بتاتا","{t} میں نوے فیصد لوگ یہی غلطی کرتے ہیں","اگر {t} سمجھنا ہے تو پہلے یہ سن لو","یہ {t} والی بات تمہیں ہلا کر رکھ دے گی","{t}: جو دکھتا ہے، وہ ہوتا نہیں","تین سیکنڈ میں {t} کا اصل راز سمجھو","کوئی نہیں بولے گا، میں بولتا ہوں: {t} ایسے کام کرتا ہے","{a} — اور سب اس پر چپ ہیں، آج بات ہوگی","غلط سمجھے تھے تم {t} کو، اصل بات یہ ہے","یہ ایک جملہ {t} کے بارے میں تمہاری سوچ بدل دے گا","{t} کا وہ پہلو جو سب چھپا رہے ہیں","محفوظ کر لو، {t} پر یہ بات دوبارہ نہیں ملے گی","{c} میں جیتنا ہے تو یہ ایک کام کرنا ہوگا","پہلے یہ سن لو، پھر {t} پر فیصلہ کرنا"],
+      funny:["{t} اور میں، دونوں ایک دوسرے سے پریشان ہیں","جب {t} آتا ہے تو دماغ چھٹی پر چلا جاتا ہے","{t} کا حال کچھ ایسا ہے کہ ہنسی بھی آتی ہے اور رونا بھی","امی نے کہا تھا {t} سے دور رہو، ہم نے سنا ہی نہیں","{t} میں ماہر ہوں، بس نتیجہ الٹا آتا ہے","یہ {t} ہے یا مزاحیہ پروگرام، سمجھ نہیں آتا","{a} — اور پھر جو ہوا، وہی اصل مزہ ہے","لوگ {t} کو سنجیدہ لیتے ہیں، میں پاپ کارن لے کر بیٹھا ہوں","{t} نے آج پھر وہی حرکت کر دی","اگر {t} انسان ہوتا تو سب سے زیادہ بلاک ہوتا","{t} سمجھنے گیا تھا، خود الجھ کر آ گیا","یہ والا {t} لمحہ سب کے ساتھ ہوتا ہے، مان لو","{c} کا یہ منظر دیکھ کر ہنسی روکنا مشکل ہے","منصوبہ کچھ تھا، {t} نے کچھ اور کر دیا"],
+      serious:["{t} پر بات کرنا ضروری ہے، اور آج وہی بات ہوگی","حقیقت یہ ہے کہ {t} ہم سب کو متاثر کرتا ہے","{t} کو سمجھنے کے لیے پہلے سچ سننا ہوگا","یہ ویڈیو {t} کے ان پہلوؤں پر ہے جن پر کم بات ہوتی ہے","{t} صرف ایک لفظ نہیں، ایک پوری کہانی ہے","اگر {t} تمہاری زندگی کا حصہ ہے تو یہ سننا ضروری ہے","{a} — {t} کی وہ بات جو ہر کسی کو معلوم ہونی چاہیے","وقت آ گیا ہے {t} کو سنجیدگی سے لینے کا","{t} میں چھپا سبق ہر کسی کے کام کا ہے","سوال یہ نہیں کہ {t} کیا ہے، سوال یہ ہے کہ ہم کیا کرتے ہیں","{t} پر خاموشی اب ختم ہونی چاہیے","یہ تین باتیں {t} کے بارے میں ہمیشہ یاد رکھو","{c} کو ہلکا لینا سب سے بڑی غلطی ہے","آج {t} پر وہی بات ہوگی جو سب ٹال دیتے ہیں"]
     },
     english:{
-      emotional:["{t}... one word, and the heart just stops","If only someone understood {t}, the pain would speak itself","It's 3 a.m. and {t} won't let you sleep","{t} taught me every smile hides a story","People say move on, but {t} never really leaves","If you've been through {t}, this video is only for you","Only someone who silently survived {t} will understand this","One day {t} will just be a memory. Today is the hard part","My heart said stop. {t} said keep going","What I lost in {t}, I found in myself","Some wounds are like {t}: invisible, but they ache","You are not alone. {t} touches every heart once"],
-      bold:["Stop! Nobody tells you this truth about {t}","90% of people make this one mistake with {t}","If you want to understand {t}, hear this first","This one thing about {t} will shake you","{t}: what you see is not what it is","The real secret of {t}, in 3 seconds","Nobody will say it, so I will: this is how {t} works","Everyone is silent about {t}. Today we talk","You understood {t} wrong. Here is the truth","One line about {t} that changes how you think","The side of {t} everyone is hiding","Save this. You won't hear this about {t} again"],
-      funny:["{t} and I are both tired of each other","When {t} shows up, my brain goes on leave","{t} is funny and painful at the same time","Mom warned me about {t}. I did not listen","I'm an expert at {t}. The results are just backwards","Is this {t} or a comedy show?","What happened because of {t} is the real joke","People take {t} seriously. I brought popcorn","{t} did it again today","If {t} were a person, it would be blocked the most","I went to understand {t} and came back confused","This {t} moment happens to everyone. Admit it"],
-      serious:["We need to talk about {t}, and today we will","The truth is, {t} affects all of us","To understand {t}, first hear the truth","This video is about the side of {t} nobody discusses","{t} is not just a word, it is a whole story","If {t} is part of your life, you need to hear this","Things about {t} everyone should know","It is time to take {t} seriously","The lesson hidden in {t} is for everyone","The question is not what {t} is. It is what we do","The silence around {t} should end now","Three things about {t} to always remember"]
+      emotional:["{t}... one word, and the heart just stops","{a} — that is where the real story of {t} lives","It's 3 a.m. and {t} won't let you sleep","If only someone understood {t}, the pain would speak itself","{t} taught me every smile hides a story","People say move on, but {t} never really leaves","If you've been through {t}, this video is only for you","{a}, and only someone who survived {t} will get it","One day {t} will just be a memory. Today is the hard part","My heart said stop. {t} said keep going","What I lost in {t}, I found in myself","You are not alone. {t} touches every heart once","Remembering {a} still brings tears","Only people who feel {c} deeply will understand this"],
+      bold:["Stop! Nobody tells you this truth about {t}","90% of people make this one mistake with {t}","If you want to understand {t}, hear this first","This one thing about {t} will shake you","{t}: what you see is not what it is","The real secret of {t}, in 3 seconds","Nobody will say it, so I will: this is how {t} works","{a} — and everyone stays silent, today we talk","You understood {t} wrong. Here is the truth","One line about {t} that changes how you think","The side of {t} everyone is hiding","Save this. You won't hear this about {t} again","To win at {c}, do this one thing","Hear this first, then decide about {t}"],
+      funny:["{t} and I are both tired of each other","When {t} shows up, my brain goes on leave","{t} is funny and painful at the same time","Mom warned me about {t}. I did not listen","I'm an expert at {t}. The results are just backwards","Is this {t} or a comedy show?","{a} — and what happened next is the real joke","People take {t} seriously. I brought popcorn","{t} did it again today","If {t} were a person, it would be blocked the most","I went to understand {t} and came back confused","This {t} moment happens to everyone. Admit it","Try not laughing at this {c} scene","The plan was one thing, {t} did another"],
+      serious:["We need to talk about {t}, and today we will","The truth is, {t} affects all of us","To understand {t}, first hear the truth","This video is about the side of {t} nobody discusses","{t} is not just a word, it is a whole story","If {t} is part of your life, you need to hear this","{a} — the thing about {t} everyone should know","It is time to take {t} seriously","The lesson hidden in {t} is for everyone","The question is not what {t} is. It is what we do","The silence around {t} should end now","Three things about {t} to always remember","Taking {c} lightly is the biggest mistake","Today we say the thing about {t} everyone avoids"]
     }
   };
+  const CLOSERS = {
+    roman:[""," — aakhir tak dekho",". Sach hai na?",". Tum bhi aise hi ho?"," — save kar lo",". Dil ko lagi?"," — part 2 chahiye?",". Comment mein batao"],
+    urdu:[""," — آخر تک دیکھو","۔ سچ ہے نا؟","۔ تم بھی ایسے ہی ہو؟"," — محفوظ کر لو","۔ دل کو لگی؟"," — دوسرا حصہ چاہیے؟","۔ تبصرے میں بتاؤ"],
+    english:[""," — watch till the end",". True, right?",". Is this you too?"," — save this",". Did it hit?"," — want part 2?",". Tell me in comments"]
+  };
   const CAPTIONS = {
-    roman:["{t} par ye baat dil ko lagi ho to save kar lo. Tumhara tajurba kya hai?","{c} ki ye kahani sirf meri nahi, hum sab ki hai. Share karo us dost ko jise is ki zaroorat hai.","{t} samajhna asaan nahi, par ye video sab kuch keh gayi. Comment mein apni raaye do.","Aaj ka sabak: {t} ko halka mat lo. Agree ho to dil wala button dabao.","{t} ke baare mein woh baat jo sab sochte hain, bolta koi nahi. Tum kya kehte ho?","Ye {c} wali feeling sab ko hoti hai, bas lafz nahi milte. Save kar lo, kaam aayega.","{t} — ek lafz, hazaar kahaniyan. Apni kahani comment mein likho.","Agar ye video dil ko chhoo gayi to share zaroor karna. {t} par aur videos aa rahi hain."],
-    urdu:["{t} پر یہ بات دل کو لگی ہو تو محفوظ کر لو۔ تمہارا تجربہ کیا ہے؟","{c} کی یہ کہانی صرف میری نہیں، ہم سب کی ہے۔ اس دوست کو بھیجو جسے اس کی ضرورت ہے۔","{t} سمجھنا آسان نہیں، مگر یہ ویڈیو سب کچھ کہہ گئی۔ تبصرے میں اپنی رائے دو۔","آج کا سبق: {t} کو ہلکا مت لو۔ متفق ہو تو دل والا بٹن دباؤ۔","{t} کے بارے میں وہ بات جو سب سوچتے ہیں، بولتا کوئی نہیں۔ تم کیا کہتے ہو؟","یہ {c} والی کیفیت سب کو ہوتی ہے، بس لفظ نہیں ملتے۔ محفوظ کر لو، کام آئے گا۔","{t} — ایک لفظ، ہزار کہانیاں۔ اپنی کہانی تبصرے میں لکھو۔","اگر یہ ویڈیو دل کو چھو گئی تو آگے ضرور بھیجنا۔ {t} پر مزید ویڈیوز آ رہی ہیں۔"],
-    english:["If this about {t} hit your heart, save it. What is your experience?","This {c} story is not just mine, it is ours. Share it with a friend who needs it.","Understanding {t} is not easy, but this video said it all. Tell me your view in the comments.","Today's lesson: never take {t} lightly. Tap the heart if you agree.","The thing about {t} everyone thinks but nobody says. What do you think?","Everyone feels this {c} feeling, words just fail. Save this for later.","{t} — one word, a thousand stories. Write yours in the comments.","If this touched your heart, please share. More videos on {t} are coming."]
+    roman:["{t} par ye baat dil ko lagi ho to save kar lo. Tumhara tajurba kya hai?","{c} ki ye kahani sirf meri nahi, hum sab ki hai. Share karo us dost ko jise is ki zaroorat hai.","{t} samajhna asaan nahi, par ye video sab kuch keh gayi. Comment mein apni raaye do.","Aaj ka sabak: {t} ko halka mat lo. Agree ho to dil wala button dabao.","{t} ke baare mein woh baat jo sab sochte hain, bolta koi nahi. Tum kya kehte ho?","Ye {c} wali feeling sab ko hoti hai, bas lafz nahi milte. Save kar lo, kaam aayega.","{t} — ek lafz, hazaar kahaniyan. Apni kahani comment mein likho.","Agar ye video dil ko chhoo gayi to share zaroor karna. {t} par aur videos aa rahi hain.","{a}... bas yehi kehna tha. {t} samajhne wale samajh gaye honge.","Kabhi kabhi {t} par khamoshi hi sab se bada jawab hoti hai. Tum kya sochte ho?","Ye {c} wali baat har kisi ke dil ki hai. Us dost ko bhejo jo aaj thak gaya hai.","{t} ne jo sikhaya, woh kitabon mein nahi milta. Save kar lo, dobara kaam aayega."],
+    urdu:["{t} پر یہ بات دل کو لگی ہو تو محفوظ کر لو۔ تمہارا تجربہ کیا ہے؟","{c} کی یہ کہانی صرف میری نہیں، ہم سب کی ہے۔ اس دوست کو بھیجو جسے اس کی ضرورت ہے۔","{t} سمجھنا آسان نہیں، مگر یہ ویڈیو سب کچھ کہہ گئی۔ تبصرے میں اپنی رائے دو۔","آج کا سبق: {t} کو ہلکا مت لو۔ متفق ہو تو دل والا بٹن دباؤ۔","{t} کے بارے میں وہ بات جو سب سوچتے ہیں، بولتا کوئی نہیں۔ تم کیا کہتے ہو؟","یہ {c} والی کیفیت سب کو ہوتی ہے، بس لفظ نہیں ملتے۔ محفوظ کر لو، کام آئے گا۔","{t} — ایک لفظ، ہزار کہانیاں۔ اپنی کہانی تبصرے میں لکھو۔","اگر یہ ویڈیو دل کو چھو گئی تو آگے ضرور بھیجنا۔ {t} پر مزید ویڈیوز آ رہی ہیں۔","{a}... بس یہی کہنا تھا۔ {t} سمجھنے والے سمجھ گئے ہوں گے۔","کبھی کبھی {t} پر خاموشی ہی سب سے بڑا جواب ہوتی ہے۔ تم کیا سوچتے ہو؟","یہ {c} والی بات ہر کسی کے دل کی ہے۔ اس دوست کو بھیجو جو آج تھک گیا ہے۔","{t} نے جو سکھایا، وہ کتابوں میں نہیں ملتا۔ محفوظ کر لو، دوبارہ کام آئے گا۔"],
+    english:["If this about {t} hit your heart, save it. What is your experience?","This {c} story is not just mine, it is ours. Share it with a friend who needs it.","Understanding {t} is not easy, but this video said it all. Tell me your view in the comments.","Today's lesson: never take {t} lightly. Tap the heart if you agree.","The thing about {t} everyone thinks but nobody says. What do you think?","Everyone feels this {c} feeling, words just fail. Save this for later.","{t} — one word, a thousand stories. Write yours in the comments.","If this touched your heart, please share. More videos on {t} are coming.","{a}... that is all I wanted to say. Those who know {t} will understand.","Sometimes silence is the biggest answer about {t}. What do you think?","This {c} truth lives in every heart. Send it to a friend who is tired today.","What {t} teaches, books never will. Save this, you will need it again."]
   };
   function rng(seed){let a=seed>>>0||1;return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
   function shuffled(arr,rand){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-  function fill(tpl,topic,catLabel){return tpl.split("{t}").join(topic).split("{c}").join(catLabel)}
+  function pick(arr,rand){return arr[Math.floor(rand()*arr.length)]}
+  function fill(tpl,topic,catLabel,angle){return tpl.split("{t}").join(topic).split("{c}").join(catLabel).split("{a}").join(angle)}
   function topicTag(topic){
     const slug=topic.toLowerCase().replace(/[^a-z0-9 ]/g,"").trim().replace(/\s+/g,"");
     return slug.length>=3?"#"+slug:null;
@@ -215,23 +542,41 @@ const HookBanao = (() => {
   function generate(opts){
     const topic=(opts.topic||"").trim()||"ye baat";
     const cat=CATEGORIES[opts.category]||CATEGORIES.deep;
-    const lang=HOOKS[opts.language]?opts.language:"roman";
-    const tone=HOOKS[lang][opts.tone]?opts.tone:"emotional";
+    const lang=FRAMES[opts.language]?opts.language:"roman";
+    const tone=FRAMES[lang][opts.tone]?opts.tone:"emotional";
     const platform=PLATFORM_TAGS[opts.platform]?opts.platform:"tiktok";
     const rand=rng(opts.seed||1);
     const catLabel=cat[lang];
-    const hooks=shuffled(HOOKS[lang][tone],rand).slice(0,10).map(t=>fill(t,topic,catLabel));
+    const angles=lang==="roman"?cat.angles:ANGLES[lang];
+    // build the full hook combination space for this choice, shuffle, take 10
+    const combos=[];
+    for(const f of FRAMES[lang][tone]) for(const a of angles) for(const cl of CLOSERS[lang]) combos.push(fill(f,topic,catLabel,a)+(f.includes("{a}")?"":" — "+a)+cl);
+    const hooks=[...new Set(shuffled(combos,rand))].slice(0,10);
     const cta=CTA[lang][platform];
-    const captions=shuffled(CAPTIONS[lang],rand).slice(0,5).map(t=>fill(t,topic,catLabel)+" "+cta);
+    const capCombos=[];
+    for(const f of CAPTIONS[lang]) for(const a of angles) capCombos.push(fill(f,topic,catLabel,a)+" "+cta);
+    const captions=[...new Set(shuffled(capCombos,rand))].slice(0,5);
     const tt=topicTag(topic);
+    const tagPool=shuffled(cat.tags.concat(cat.search),rand);
     const hashtagSets=[
-      {name:"Reach set",tags:dedupeCap([PLATFORM_TAGS[platform][0],PLATFORM_TAGS[platform][1],cat.tags[0],tt,cat.tags[3]])},
-      {name:"Niche set",tags:dedupeCap([cat.tags[0],cat.tags[1],cat.tags[2],tt,cat.tags[4]])},
-      {name:"Search set",tags:dedupeCap([cat.search[0],cat.search[1],tt,cat.search[2],PLATFORM_TAGS[platform][2]])}
+      {name:"Reach set",tags:dedupeCap([PLATFORM_TAGS[platform][0],PLATFORM_TAGS[platform][1],cat.tags[0],tt,tagPool[0]])},
+      {name:"Niche set",tags:dedupeCap([cat.tags[0],cat.tags[1],cat.tags[2],tt,tagPool[1]])},
+      {name:"Search set",tags:dedupeCap([cat.search[0],cat.search[1],tt,cat.search[2],PLATFORM_TAGS[platform][2]])},
+      {name:"Fresh set",tags:dedupeCap([tagPool[2],tagPool[3],tt,PLATFORM_TAGS[platform][3],tagPool[4]])}
     ];
-    return {hooks,captions,hashtagSets};
+    const kwPool=shuffled(cat.keywords,rand);
+    const keywords=[...new Set([topic+" "+catLabel, topic+" status", topic+" video", topic+" reels", topic+" quotes", catLabel+" status"].concat(kwPool))].slice(0,10);
+    return {hooks,captions,hashtagSets,keywords};
   }
-  return {generate,CATEGORIES};
+  function stats(){
+    let hooksPerChoice=0;
+    for(const lang of ["roman","urdu","english"]) for(const tone in FRAMES[lang])
+      hooksPerChoice+=FRAMES[lang][tone].length*(lang==="roman"?4:6)*CLOSERS[lang].length;
+    const cats=Object.keys(CATEGORIES).length;
+    return {categories:cats,hooksPerTopicAllChoices:hooksPerChoice*cats,
+      captionsPerTopicAllChoices:3*12*4*cats};
+  }
+  return {generate,CATEGORIES,stats};
 })();
 if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
 // === LOGIC END ===
@@ -240,15 +585,22 @@ if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
   let seed=Date.now()%100000;
   let lastOpts=null;
   const $=id=>document.getElementById(id);
+  const seenHooks=new Set();
   function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
   function row(text,meta,rtl){
     return '<div class="result"><div style="flex:1"><p'+(rtl?' dir="rtl"':"")+'>'+esc(text)+'</p>'+(meta?'<div class="meta">'+esc(meta)+'</div>':"")+'</div><button type="button" class="copy" data-copy="'+esc(text)+'">Copy</button></div>';
   }
   function render(opts){
-    const out=HookBanao.generate(Object.assign({},opts,{seed:seed}));
+    let out=HookBanao.generate(Object.assign({},opts,{seed:seed}));
+    const fresh=out.hooks.filter(h=>!seenHooks.has(h));
+    let guard=0;
+    while(fresh.length<10&&guard<40){seed=(seed+31337)%100000000;const more=HookBanao.generate(Object.assign({},opts,{seed:seed}));more.hooks.forEach(h=>{if(!seenHooks.has(h)&&!fresh.includes(h)&&fresh.length<10)fresh.push(h)});guard++}
+    if(fresh.length)out.hooks=fresh.slice(0,10);
+    out.hooks.forEach(h=>seenHooks.add(h));
     const rtl=opts.language==="urdu";
-    $("hooks").innerHTML=out.hooks.map(h=>row(h,"",rtl)).join("");
+    $("hooks").innerHTML=out.hooks.map(h=>row(h,"",rtl)).join("");document.querySelectorAll(".result").forEach((r,i)=>r.style.setProperty("--i",i%10));
     $("captions").innerHTML=out.captions.map(c=>row(c,c.length+" characters",rtl)).join("");
+    $("keywords").innerHTML=row(out.keywords.join(", "),"Search keywords · "+out.keywords.length,false);
     $("hashtags").innerHTML=out.hashtagSets.map(s=>row(s.tags.join(" "),s.name+" · "+s.tags.length+" hashtags",false)).join("");
     $("results").classList.remove("hidden");
     document.querySelectorAll(".copy").forEach(btn=>{
@@ -263,16 +615,138 @@ if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
   }
   $("gen-form").addEventListener("submit",e=>{
     e.preventDefault();
+    if(window.HookBanaoAuth&&!window.HookBanaoAuth.consume())return;
     lastOpts={topic:$("topic").value,category:$("category").value,language:$("language").value,platform:$("platform").value,tone:$("tone").value};
     seed=(seed+7919)%100000000;
     render(lastOpts);
     $("results").scrollIntoView({behavior:"smooth"});
   });
-  $("regen").addEventListener("click",()=>{
+  const regenBtn=$("regen"); if(regenBtn) regenBtn.addEventListener("click",()=>{
     if(!lastOpts)return;
     seed=(seed+104729)%100000000;
     render(lastOpts);
   });
+})();
+</script>
+
+
+<script>
+// === Soft limit + login (UI ready to wire to Firebase Auth) ===
+// Real accounts need a free Firebase project (see report). Until AUTH_CONFIG
+// is filled with the project's web config, login buttons honestly say
+// "jald aa raha hai" and NO account data is collected or stored.
+window.HookBanaoAuth=(function(){
+  var AUTH_CONFIG=null; // <-- Firebase web config yahan aayega: {apiKey,authDomain,projectId,appId}
+  var GUEST_LIMIT=5, USER_LIMIT=50;
+  function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+  function load(){try{var u=JSON.parse(localStorage.getItem("hb_usage")||"{}");if(u.date!==today())u={date:today(),count:0};return u}catch(e){return{date:today(),count:0}}}
+  function save(u){try{localStorage.setItem("hb_usage",JSON.stringify(u))}catch(e){}}
+  function user(){try{return JSON.parse(localStorage.getItem("hb_user")||"null")}catch(e){return null}}
+  function limit(){return user()?USER_LIMIT:GUEST_LIMIT}
+  function remaining(){return Math.max(0,limit()-load().count)}
+  function paint(){
+    var r=remaining(),u=user();
+    var txt=u?("Login ✓ · Aaj baqi: "+r+" / "+USER_LIMIT):("Aaj ke free: "+r+" baqi");
+    ["quota-pill","quota-pill-card"].forEach(function(id){var el=document.getElementById(id);if(el){el.textContent=txt;el.classList.toggle("low",r<=1)}});
+    var lb=document.getElementById("login-open");if(lb)lb.textContent=u?"Logout":"Login";
+  }
+  function openModal(){document.getElementById("login-modal").classList.add("open")}
+  function closeModal(){document.getElementById("login-modal").classList.remove("open")}
+  function msg(t){var m=document.getElementById("auth-msg");m.textContent=t;m.classList.add("show")}
+  // Returns true if a generate may proceed (and counts it); else opens modal.
+  function consume(){
+    if(remaining()<=0){openModal();return false}
+    var u=load();u.count++;save(u);paint();return true;
+  }
+  function setUser(u){ // called by real auth wiring after verified sign-in
+    if(u)localStorage.setItem("hb_user",JSON.stringify({name:u.name||"",email:u.email||""}));
+    else localStorage.removeItem("hb_user");
+    paint();
+  }
+  document.getElementById("login-later").addEventListener("click",closeModal);
+  document.getElementById("login-modal").addEventListener("click",function(e){if(e.target===this)closeModal()});
+  document.getElementById("login-open").addEventListener("click",function(){
+    if(user()){setUser(null)}else{openModal()}
+  });
+  document.getElementById("google-login").addEventListener("click",function(){
+    if(!AUTH_CONFIG){msg("Login jald aa raha hai — abhi account banana band hai. Tumhari free limit kal phir khul jayegi.");return}
+    // Firebase wiring point: signInWithPopup(auth, new GoogleAuthProvider())
+    // .then(r=>{HookBanaoAuth.setUser({name:r.user.displayName,email:r.user.email});closeModal();})
+  });
+  document.getElementById("email-login-form").addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!AUTH_CONFIG){msg("Email login jald aa raha hai — abhi account banana band hai. Tumhari free limit kal phir khul jayegi.");return}
+    // Firebase wiring point: sendSignInLinkToEmail(auth, email, {url:location.href,handleCodeInApp:true})
+  });
+  paint();
+  return {consume:consume,remaining:remaining,openModal:openModal,setUser:setUser,GUEST_LIMIT:GUEST_LIMIT,USER_LIMIT:USER_LIMIT};
+})();
+</script>
+<script>
+document.querySelectorAll('.chip[data-topic]').forEach(function(c){c.addEventListener('click',function(){var t=document.getElementById('topic');t.value=c.getAttribute('data-topic');t.focus();document.querySelector('.tool-card').scrollIntoView({behavior:'smooth',block:'center'});});});
+function syncCategory(cat){
+  document.getElementById('category').value=cat;
+  document.querySelectorAll('.cat-chip').forEach(function(x){x.classList.toggle('active',x.getAttribute('data-cat')===cat);});
+}
+document.querySelectorAll('.cat-chip').forEach(function(c){c.addEventListener('click',function(){
+  syncCategory(c.getAttribute('data-cat'));
+  var form=document.getElementById('gen-form');
+  if(document.getElementById('topic').value.trim() && !document.getElementById('results').classList.contains('hidden')){
+    form.dispatchEvent(new Event('submit',{cancelable:true}));
+  } else if(!document.getElementById('topic').value.trim()){document.getElementById('topic').focus();}
+});});
+document.getElementById('category').addEventListener('change',function(){syncCategory(this.value);});
+syncCategory(document.getElementById('category').value);
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.toggle('active',x===t);});
+  document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.toggle('active',p.id==='panel-'+t.getAttribute('data-tab'));});
+});});
+document.querySelectorAll('.shuffle-btn').forEach(function(b){b.addEventListener('click',function(){
+  var r=document.getElementById('regen'); if(r){r.click();} else {document.getElementById('gen-form').dispatchEvent(new Event('submit',{cancelable:true}));}
+});});</script>
+
+<script>
+// === Animation helpers: rotating hook, scroll reveal, copy sparkles ===
+(function(){
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var examples=["Raat ke 3 baje neend kyun nahi aati?","Sab ko khush karte karte khud kho gaye?","Paisa aata hai, rukta kyun nahi?","Dil toota hai, kahani khatam nahi hui.","Pehle 3 second hi sab kuch hain!"];
+  var el=document.getElementById("rot-text");
+  if(el&&!reduced){
+    var i=0,pos=examples[0].length,del=true;
+    (function tick(){
+      var cur=examples[i],wait=del?38:78;
+      if(del){pos--;if(pos<=0){pos=0;del=false;i=(i+1)%examples.length;wait=350}}
+      else{pos++;if(pos>=examples[i].length){pos=examples[i].length;del=true;wait=1900}}
+      el.textContent=examples[i].slice(0,pos);
+      setTimeout(tick,wait);
+    })();
+  }
+  if("IntersectionObserver" in window&&!reduced){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll(".tile,.faq,.section-title").forEach(function(x){x.classList.add("reveal");io.observe(x)});
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".copy"):null;
+    if(!b||reduced)return;
+    var colors=["#ffb020","#ff4d8d","#22d3ee","#34d399","#ffd166"];
+    for(var k=0;k<12;k++){
+      var sp=document.createElement("span");sp.className="spark";
+      var ang=Math.random()*Math.PI*2,dist=34+Math.random()*44;
+      sp.style.background=colors[k%colors.length];
+      sp.style.setProperty("--dx",Math.cos(ang)*dist+"px");
+      sp.style.setProperty("--dy",Math.sin(ang)*dist-18+"px");
+      b.appendChild(sp);setTimeout(function(x){return function(){x.remove()}}(sp),750);
+    }
+  });
+})();
+</script>
+<script>
+// Theme A: typing hook in phone + animated counters
+(function(){
+  var hooks=["Raat ke 3 baje neend kyun nahi aati?","Log badal nahi jaate, bas asli chehra dikha dete hain","Mehnat poori, phir bhi views zero?","Sabr ka matlab haar maan lena nahi hota","Jo chala gaya, woh tumhara tha hi nahi"];
+  var hb=document.getElementById('hookbig'),hi=0;
+  if(hb){(function typeHook(){var t=hooks[hi%hooks.length];hi++;var i=0;hb.textContent='';var iv=setInterval(function(){hb.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(iv);setTimeout(typeHook,2100)}},42)})();}
+  document.querySelectorAll('.stat b').forEach(function(el){var end=+el.dataset.n,s=0;var iv=setInterval(function(){s+=Math.ceil(end/38);if(s>=end){s=end;clearInterval(iv)}el.textContent=s.toLocaleString()+el.dataset.suf},36)});
 })();
 </script>
 </body>
