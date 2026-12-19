@@ -1,5 +1,5 @@
 // HookBanao service worker — versioned cache, network-first for pages so updates never get stuck.
-const VERSION = 'hookbanao-v1';
+const VERSION = 'hookbanao-v2';
 const CACHE = VERSION + '-shell';
 const SHELL = [
   '/', '/index.html', '/about.html', '/contact.html', '/privacy.html', '/terms.html',
