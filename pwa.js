@@ -6,8 +6,22 @@
       navigator.serviceWorker.register('/sw.js').catch(function () {});
     });
   }
+  // Separate install accounting in Google Analytics (added 2026-12-22 at Kashan's request):
+  // "app_install" = the app was installed, "app_launch" = opened from the home-screen app.
+  function track(name) {
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, { event_category: 'pwa' }); } catch (e) {}
+  }
+  window.addEventListener('appinstalled', function () { track('app_install'); });
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-  if (standalone) return; // already installed / running as app
+  if (standalone) {
+    try {
+      if (!sessionStorage.getItem('hb-app-launch-counted')) {
+        sessionStorage.setItem('hb-app-launch-counted', '1');
+        track('app_launch');
+      }
+    } catch (e) { track('app_launch'); }
+    return; // already installed / running as app
+  }
   var dismissedAt = 0;
   try { dismissedAt = +localStorage.getItem('hb-install-dismissed') || 0; } catch (e) {}
   if (Date.now() - dismissedAt < 14 * 24 * 60 * 60 * 1000) return;
