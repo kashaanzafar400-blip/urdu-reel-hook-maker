@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HookBanao — Free Urdu Reel Hook, Caption &amp; Hashtag Maker for TikTok, Instagram &amp; Shorts</title>
 <meta name="description" content="Free Urdu, Roman Urdu and English hook, caption and hashtag maker for TikTok, Instagram Reels and YouTube Shorts creators. Topic likho, ready-to-copy hooks, captions aur hashtags pao.">
-<meta name="keywords" content="urdu caption maker, roman urdu captions, tiktok hook generator, instagram reel caption urdu, hashtag generator urdu, viral hook urdu, youtube shorts caption, hookbanao">
+<meta name="keywords" content="urdu caption maker, roman urdu captions, tiktok hook generator, instagram reel caption urdu, hashtag generator urdu, strong hook urdu, youtube shorts caption, hookbanao">
 <meta property="og:title" content="HookBanao — Urdu Reel Hook &amp; Caption Maker">
-<meta property="og:description" content="Topic likho, 10 strong hooks, 5 captions aur hashtag sets ready-to-copy pao. Roman Urdu, Urdu aur English mein. Free shuru karo, login se limit khul jati hai.">
+<meta property="og:description" content="Topic likho, 10 strong hooks, 5 captions aur hashtag sets ready-to-copy pao. Roman Urdu, Urdu aur English mein. Roz 5 free generates, limit kal reset ho jati hai.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hookbanao.com/">
 <link rel="canonical" href="https://hookbanao.com/">
@@ -233,6 +233,10 @@ footer a{color:#c2185b}
 @media(min-width:760px){.sticky-cta{left:50%;right:auto;transform:translateX(-50%);width:560px}}
 body{padding-bottom:96px}
 @media(prefers-reduced-motion:reduce){.orb,.phone,.float,.mtrack,.pbar i{animation:none!important}}
+
+/* Claude fix 2026-12-30: tool first screen */
+.hero{padding:1rem .4rem .4rem}.hero h1{font-size:clamp(2rem,7vw,3.2rem);margin:.6rem 0 .5rem}.stage,.urdu-line{display:none}.rotator{margin:.6rem auto}.chips{margin:.7rem auto .1rem}.stats{margin:14px auto 2px}
+@media(max-width:560px){.hero{padding:.7rem .2rem .2rem}.badge{font-size:.74rem}.tagline{font-size:.96rem}.rotator,.stats{display:none}main{padding-top:.4rem}.tool-card{padding:1.1rem 1rem 1rem}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSMPV6HQ80"></script>
@@ -255,7 +259,7 @@ body{padding-bottom:96px}
 <header>
   <div class="topbar">
     <div class="logo">Hook<span>Banao</span></div>
-    <span class="top-right"><span class="quota-pill" id="quota-pill">Aaj ke free: 5 baqi</span><button class="login-btn" id="login-open" type="button">Login</button></span>
+    <span class="top-right"><span class="quota-pill" id="quota-pill">Aaj ke free: 5 baqi</span></span>
   </div>
   <div class="hero">
     <span class="badge"><i></i> TikTok · Instagram Reels · YouTube Shorts</span>
@@ -269,16 +273,16 @@ body{padding-bottom:96px}
       <button class="chip" type="button" data-topic="paisa bachana">💰 paisa bachana</button>
       <button class="chip" type="button" data-topic="akela pan">🌙 akela pan</button>
     </div>
-    <p class="urdu-line">اب ہر ریل دھماکہ کرے گی 🔥</p>
+    <p class="urdu-line">پہلے 3 سیکنڈ مضبوط بنائیں ✨</p>
     <div class="stage">
-      <div class="float f1">💔 Dil Tootna</div><div class="float f2">🔥 Viral Hook</div><div class="float f3">#️⃣ Hashtags Ready</div><div class="float f4">✨ 1-Tap Copy</div>
+      <div class="float f1">💔 Dil Tootna</div><div class="float f2">🎯 Strong Hook</div><div class="float f3">#️⃣ Hashtags Ready</div><div class="float f4">✨ 1-Tap Copy</div>
       <div class="phone"><div class="screen"><div class="reeltag">▶ REEL · 0:07</div><div class="hookbig" id="hookbig"></div><div class="hooksub">HookBanao se banaya ✨ · @mkayzee__</div><div class="pbar"><i></i></div></div></div>
     </div>
     <div class="stats">
-      <div class="stat"><b data-n="26" data-suf="">0</b><span>Categories</span></div>
-      <div class="stat"><b data-n="100" data-suf="K+">0</b><span>Combinations</span></div>
-      <div class="stat"><b data-n="3" data-suf="">0</b><span>Zubanein</span></div>
-      <div class="stat"><b data-n="10" data-suf="s">0</b><span>Mein Ready</span></div>
+      <div class="stat"><b data-n="26" data-suf="">26</b><span>Categories</span></div>
+      <div class="stat"><b data-n="100" data-suf="K+">100K+</b><span>Combinations</span></div>
+      <div class="stat"><b data-n="3" data-suf="">3</b><span>Zubanein</span></div>
+      <div class="stat"><b data-n="10" data-suf="s">10s</b><span>Mein Ready</span></div>
     </div>
   </div>
 </header>
@@ -286,10 +290,13 @@ body{padding-bottom:96px}
   <section class="card tool-card" aria-label="Hook generator">
     <div class="tool-head"><div class="spark">✨</div><div><h2>Apna hook banao</h2><p>Bas topic likho, baaki HookBanao kar dega.</p></div></div>
     <form id="gen-form">
-      <label>Category jaldi choose karo</label>
-      <div class="chips cat-chips chip-scroll"><button class="chip cat-chip " type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip " type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip " type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip " type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip " type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip " type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip " type="button" data-cat="money">💰 Money</button><button class="chip cat-chip " type="button" data-cat="business">💼 Business</button><button class="chip cat-chip " type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip " type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip " type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip " type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip " type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip " type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip " type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip " type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip " type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip " type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip " type="button" data-cat="study">📚 Study</button><button class="chip cat-chip " type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip " type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip " type="button" data-cat="news">📰 News</button><button class="chip cat-chip " type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip " type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip " type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip " type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <label for="topic">Video ka topic / keyword</label>
       <input type="text" id="topic" placeholder="e.g. dil tootna, paisa, subah ki aadat, mohabbat" maxlength="60" required>
+      <button class="btn" type="submit">✨ Hooks Banao — Free</button>
+      <p class="quota-line"><span class="quota-pill in-card" id="quota-pill-card">Aaj ke free: 5 baqi</span></p>
+      <p class="mini-note">Roz 5 free generates · Limit kal reset ho jati hai · Sab tumhare phone mein banta hai</p>
+    <label>Category jaldi choose karo</label>
+      <div class="chips cat-chips chip-scroll"><button class="chip cat-chip " type="button" data-cat="heartbreak">💔 Heartbreak</button><button class="chip cat-chip " type="button" data-cat="love">❤️ Love</button><button class="chip cat-chip " type="button" data-cat="sad">😢 Sad</button><button class="chip cat-chip " type="button" data-cat="loneliness">🌙 Loneliness</button><button class="chip cat-chip " type="button" data-cat="motivation">🔥 Motivation</button><button class="chip cat-chip " type="button" data-cat="success">🏆 Success</button><button class="chip cat-chip " type="button" data-cat="money">💰 Money</button><button class="chip cat-chip " type="button" data-cat="business">💼 Business</button><button class="chip cat-chip " type="button" data-cat="comedy">😂 Comedy</button><button class="chip cat-chip " type="button" data-cat="attitude">😎 Attitude</button><button class="chip cat-chip " type="button" data-cat="friendship">🤝 Friendship</button><button class="chip cat-chip " type="button" data-cat="family">🏠 Family</button><button class="chip cat-chip " type="button" data-cat="islamic">🤲 Islamic</button><button class="chip cat-chip " type="button" data-cat="poetry">📜 Shayari</button><button class="chip cat-chip " type="button" data-cat="birthday">🎂 Birthday</button><button class="chip cat-chip " type="button" data-cat="travel">✈️ Travel</button><button class="chip cat-chip " type="button" data-cat="food">🍛 Food</button><button class="chip cat-chip " type="button" data-cat="fitness">💪 Fitness</button><button class="chip cat-chip " type="button" data-cat="study">📚 Study</button><button class="chip cat-chip " type="button" data-cat="gaming">🎮 Gaming</button><button class="chip cat-chip " type="button" data-cat="tech">🤖 Tech/AI</button><button class="chip cat-chip " type="button" data-cat="news">📰 News</button><button class="chip cat-chip " type="button" data-cat="cricket">🏏 Cricket</button><button class="chip cat-chip " type="button" data-cat="beauty">💄 Beauty</button><button class="chip cat-chip " type="button" data-cat="nature">🌧️ Nature</button><button class="chip cat-chip " type="button" data-cat="deep">💭 Deep Thoughts</button></div>
       <div class="grid">
         <div>
           <label for="category">Category</label>
@@ -348,10 +355,7 @@ body{padding-bottom:96px}
           </select>
         </div>
       </div>
-      <button class="btn" type="submit">✨ Hooks Banao — Free</button>
-      <p class="quota-line"><span class="quota-pill in-card" id="quota-pill-card">Aaj ke free: 5 baqi</span></p>
-      <p class="mini-note">Pehle 5 free · Login se roz 50 · Sab tumhare phone mein banta hai</p>
-    </form>
+      </form>
   </section>
 
   <section id="results" class="hidden" aria-live="polite">
@@ -422,33 +426,21 @@ body{padding-bottom:96px}
     <p>Zyada hashtags spam lagte hain. HookBanao har set mein zyada se zyada 5 related aur searchable hashtags deta hai — yehi behtar practice hai.</p>
     <h3>کیا یہ ٹول اردو رسم الخط میں بھی کام کرتا ہے؟</h3>
     <p>جی ہاں، Language میں "Urdu (اردو)" منتخب کریں، ہکس اور کیپشن اردو رسم الخط میں ملیں گے۔</p>
-    <h3>Is HookBanao free? Login chahiye?</h3>
-    <p>Shuru karna free hai: har roz 5 generates bina login ke. Uske baad limit lag jati hai — login karne se roz 50 generates milte hain. Agle din free limit khud phir khul jati hai.</p>
+    <h3>Is HookBanao free?</h3>
+    <p>Shuru karna free hai: har roz 5 generates milte hain. Uske baad aaj ki limit khatam ho jati hai aur kal reset ho jati hai. Koi account ya login nahi chahiye.</p>
     <h3>YouTube Shorts ke liye caption kaise likhein?</h3>
     <p>Platform mein "YouTube Shorts" choose karo, captions mein subscribe wali line khud shamil ho jayegi aur hashtags Shorts ke hisaab se honge.</p>
   </section>
 </main>
 
-<div class="sticky-cta"><div><b>Hook banana hai?</b><span>Roz 5 free · Login se 50</span></div><button type="button" onclick="document.querySelector('.tool-card').scrollIntoView({behavior:'smooth'})">✨ Banao</button></div>
-<div class="modal-back" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+<div class="sticky-cta"><div><b>Hook banana hai?</b><span>Roz 5 free · Limit kal reset</span></div><button type="button" onclick="document.querySelector('.tool-card').scrollIntoView({behavior:'smooth'})">✨ Banao</button></div>
+<div class="modal-back" id="limit-modal" role="dialog" aria-modal="true" aria-labelledby="limit-title">
   <div class="modal">
-    <div class="lock">🔓</div>
-    <h2 id="login-title">Aaj ki free limit <span class="grad">khatam!</span></h2>
-    <p class="sub">Login karo, limit khul jayegi — aur roz zyada hooks, captions, keywords aur hashtags banao.</p>
-    <ul class="benefits">
-      <li><span>✓</span>Roz <b>&nbsp;50 generates&nbsp;</b> (guest sirf 5)</li>
-      <li><span>✓</span>Saari 26 categories, har tab mein</li>
-      <li><span>✓</span>Pasandeeda hooks save karna (login ke saath jald)</li>
-    </ul>
-    <button class="google-btn" id="google-login" type="button"><span class="g">G</span> Google se login karo</button>
-    <div class="or">ya email se</div>
-    <form class="email-row" id="email-login-form">
-      <input type="email" id="login-email" placeholder="tumhara@email.com" autocomplete="email" required>
-      <button type="submit">Link bhejo</button>
-    </form>
-    <p class="auth-msg" id="auth-msg"></p>
-    <button class="later" id="login-later" type="button">Theek hai, kal phir aaunga — free limit kal khul jayegi</button>
-    <p class="fine">Password hum kabhi nahi maangte. Login Google ya email link se hota hai.</p>
+    <div class="lock">⏳</div>
+    <h2 id="limit-title">Aaj ki free limit <span class="grad">khatam!</span></h2>
+    <p class="sub">Aaj ke 5 free generates use ho gaye hain. Limit kal reset ho jayegi — kal phir free hooks, captions, keywords aur hashtags banao.</p>
+    <button class="later" id="limit-close" type="button">Theek hai, kal phir aaunga</button>
+    <p class="fine">Koi account ya login nahi chahiye.</p>
   </div>
 </div>
 <footer>
@@ -617,6 +609,8 @@ if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
         try{await navigator.clipboard.writeText(text)}
         catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}
         btn.textContent="Copied";btn.classList.add("done");
+        try{if(window.gtag)gtag("event","copy_result",{event_category:"tool"})}catch(e){}
+        try{window.dispatchEvent(new Event("hb-copy"))}catch(e){}
         setTimeout(()=>{btn.textContent="Copy";btn.classList.remove("done")},1600);
       });
     });
@@ -627,6 +621,7 @@ if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
     lastOpts={topic:$("topic").value,category:$("category").value,language:$("language").value,platform:$("platform").value,tone:$("tone").value};
     seed=(seed+7919)%100000000;
     render(lastOpts);
+    try{if(window.gtag)gtag("event","generate",{category:lastOpts.category,language:lastOpts.language,platform:lastOpts.platform})}catch(e){}
     $("results").scrollIntoView({behavior:"smooth"});
   });
   const regenBtn=$("regen"); if(regenBtn) regenBtn.addEventListener("click",()=>{
@@ -639,55 +634,21 @@ if (typeof module!=="undefined"&&module.exports){module.exports=HookBanao}
 
 
 <script>
-// === Soft limit + login (UI ready to wire to Firebase Auth) ===
-// Real accounts need a free Firebase project (see report). Until AUTH_CONFIG
-// is filled with the project's web config, login buttons honestly say
-// "jald aa raha hai" and NO account data is collected or stored.
+// === Daily free limit: 5 generates/day, resets tomorrow. No accounts/login. ===
 window.HookBanaoAuth=(function(){
-  var AUTH_CONFIG=null; // <-- Firebase web config yahan aayega: {apiKey,authDomain,projectId,appId}
-  var GUEST_LIMIT=5, USER_LIMIT=50;
+  var DAILY_LIMIT=5;
   function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
   function load(){try{var u=JSON.parse(localStorage.getItem("hb_usage")||"{}");if(u.date!==today())u={date:today(),count:0};return u}catch(e){return{date:today(),count:0}}}
   function save(u){try{localStorage.setItem("hb_usage",JSON.stringify(u))}catch(e){}}
-  function user(){try{return JSON.parse(localStorage.getItem("hb_user")||"null")}catch(e){return null}}
-  function limit(){return user()?USER_LIMIT:GUEST_LIMIT}
-  function remaining(){return Math.max(0,limit()-load().count)}
-  function paint(){
-    var r=remaining(),u=user();
-    var txt=u?("Login ✓ · Aaj baqi: "+r+" / "+USER_LIMIT):("Aaj ke free: "+r+" baqi");
-    ["quota-pill","quota-pill-card"].forEach(function(id){var el=document.getElementById(id);if(el){el.textContent=txt;el.classList.toggle("low",r<=1)}});
-    var lb=document.getElementById("login-open");if(lb)lb.textContent=u?"Logout":"Login";
-  }
-  function openModal(){document.getElementById("login-modal").classList.add("open")}
-  function closeModal(){document.getElementById("login-modal").classList.remove("open")}
-  function msg(t){var m=document.getElementById("auth-msg");m.textContent=t;m.classList.add("show")}
-  // Returns true if a generate may proceed (and counts it); else opens modal.
-  function consume(){
-    if(remaining()<=0){openModal();return false}
-    var u=load();u.count++;save(u);paint();return true;
-  }
-  function setUser(u){ // called by real auth wiring after verified sign-in
-    if(u)localStorage.setItem("hb_user",JSON.stringify({name:u.name||"",email:u.email||""}));
-    else localStorage.removeItem("hb_user");
-    paint();
-  }
-  document.getElementById("login-later").addEventListener("click",closeModal);
-  document.getElementById("login-modal").addEventListener("click",function(e){if(e.target===this)closeModal()});
-  document.getElementById("login-open").addEventListener("click",function(){
-    if(user()){setUser(null)}else{openModal()}
-  });
-  document.getElementById("google-login").addEventListener("click",function(){
-    if(!AUTH_CONFIG){msg("Login jald aa raha hai — abhi account banana band hai. Tumhari free limit kal phir khul jayegi.");return}
-    // Firebase wiring point: signInWithPopup(auth, new GoogleAuthProvider())
-    // .then(r=>{HookBanaoAuth.setUser({name:r.user.displayName,email:r.user.email});closeModal();})
-  });
-  document.getElementById("email-login-form").addEventListener("submit",function(e){
-    e.preventDefault();
-    if(!AUTH_CONFIG){msg("Email login jald aa raha hai — abhi account banana band hai. Tumhari free limit kal phir khul jayegi.");return}
-    // Firebase wiring point: sendSignInLinkToEmail(auth, email, {url:location.href,handleCodeInApp:true})
-  });
+  function remaining(){return Math.max(0,DAILY_LIMIT-load().count)}
+  function paint(){var r=remaining();["quota-pill","quota-pill-card"].forEach(function(id){var el=document.getElementById(id);if(el){el.textContent="Aaj ke free: "+r+" baqi";el.classList.toggle("low",r<=1)}})}
+  function openModal(){var m=document.getElementById("limit-modal");if(m)m.classList.add("open")}
+  function closeModal(){var m=document.getElementById("limit-modal");if(m)m.classList.remove("open")}
+  function consume(){if(remaining()<=0){openModal();return false}var u=load();u.count++;save(u);paint();return true}
+  var close=document.getElementById("limit-close");if(close)close.addEventListener("click",closeModal);
+  var modal=document.getElementById("limit-modal");if(modal)modal.addEventListener("click",function(e){if(e.target===this)closeModal()});
   paint();
-  return {consume:consume,remaining:remaining,openModal:openModal,setUser:setUser,GUEST_LIMIT:GUEST_LIMIT,USER_LIMIT:USER_LIMIT};
+  return {consume:consume,remaining:remaining,openModal:openModal,DAILY_LIMIT:DAILY_LIMIT};
 })();
 </script>
 <script>

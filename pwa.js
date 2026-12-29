@@ -28,6 +28,8 @@
   var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
   var deferred = null;
   var bar = null;
+  var copied = false;
+  try { copied = sessionStorage.getItem('hb-copied') === '1'; } catch (e) {}
   function showBar(onInstall) {
     if (bar) return;
     bar = document.createElement('div');
@@ -47,9 +49,14 @@
       bar.remove(); bar = null;
     });
   }
-  window.addEventListener('beforeinstallprompt', function (e) {
-    e.preventDefault();
-    deferred = e;
+  function showInstallBar() {
+    if (isIOS) {
+      showBar(function () {
+        alert('iPhone par install karne ke liye:\n\n1) Neeche Share (⬆️) button dabao\n2) "Add to Home Screen" chuno\n3) "Add" dabao\n\nHookBanao app ki tarah home screen par aa jayega.');
+      });
+      return;
+    }
+    if (!deferred) return;
     showBar(function () {
       if (!deferred) return;
       deferred.prompt();
@@ -58,14 +65,19 @@
         deferred = null;
       });
     });
+  }
+  window.addEventListener('hb-copy', function () {
+    copied = true;
+    try { sessionStorage.setItem('hb-copied', '1'); } catch (e) {}
+    showInstallBar();
+  });
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
+    if (!copied) return;
+    showInstallBar();
   });
   window.addEventListener('appinstalled', function () {
     if (bar) { bar.remove(); bar = null; }
   });
-  if (isIOS) {
-    // iPhone Safari has no install prompt: show the manual steps instead.
-    showBar(function () {
-      alert('iPhone par install karne ke liye:\n\n1) Neeche Share (⬆️) button dabao\n2) "Add to Home Screen" chuno\n3) "Add" dabao\n\nHookBanao app ki tarah home screen par aa jayega.');
-    });
-  }
 })();
